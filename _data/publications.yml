@@ -156,7 +156,7 @@
     name: "WSDM 2027 (Main Conference; CORE Rank A; acceptance rate: 15.8%)"
     url: "https://wsdm-conference.org/2027/"
     location: "Hong Kong"
-    date: "February 2027"
+    date: "15–19 February 2027"
   tags:
     - text: "Iterative Retrieval"
       class: "rag"
@@ -164,17 +164,29 @@
       class: "ai"
     - text: "Selection-Aware Evaluation"
       class: "theory"
-  links: []
+  links:
+    - type: "paper"
+      url: "/publication/WSDM2027-learned-stopping.pdf"
+      icon: "📄"
+    - type: "supplement"
+      url: "/publication/WSDM2027-learned-stopping-supplement.pdf"
+      icon: "📎"
+    - type: "code"
+      url: "https://github.com/lexuanbach/wsdm2027-learned-stopping-audit"
+      icon: "💻"
   abstract: >-
-    Iterative-retrieval agents must decide whether another search justifies its cost. A comparison with full search alone cannot establish useful adaptation because accuracy may saturate at a smaller fixed budget. We therefore ask whether a learned rule improves the accuracy-cost frontier formed by development-selected fixed budgets and answer repetition. Our selection-aware audit studies four logit-free signals in four-search question-answering trajectories. Future-best gain (FBG) predicts the largest later improvement on one realized continuation. We compare it with binary future improvement, current-answer error, and evidence coverage. We cross-fit each score by trajectory, freeze selection on development questions, and evaluate untouched questions at matched calls, tokens, and wall time.<br><br>
-    Across 26 core cells, we find that a simple policy Pareto-dominates guarded FBG in 15, while the guard improves the selected fixed budget in five. Neither FBG rule has a positive cellwise equal-call interval in the 18-cell matched-cost family. No learned policy with an available simultaneous analysis retains a positive max-t interval. Our hindsight oracle still improves full search in all fourteen fully instrumented cells by 4.84 exact-match points on average, localizing the gap to signal identification rather than stopping opportunity. Our current-error head orders stopped-answer risk better than random in all 18 cells, compared with 7 for FBG, yet independent question draws still change the endpoint decision. Under answer-once accounting, fixed budgets become stronger because answer-dependent rules retain prefix-generation costs. We contribute a frontier-based protocol, a cross-signal diagnosis of the gap between prediction and policy utility, and an anonymous audit artifact. In this regime, we reserve deployment claims for learned controllers that improve tuned deterministic controls at matched cost on an independent population under simultaneous inference.
+    An extra search can uncover a missing fact or lead an agent away from a correct answer. We test whether learned stopping rules improve accuracy over simple rules at comparable cost. We separate useful stopping opportunities, predictive signal quality, and the value of acting on those signals. We compare four signals on recorded runs of at most four searches. Future-best gain (FBG) measures the largest improvement available later in a run. We use its predicted value alone or with a guard that also requires a repeated answer. We select thresholds and simple baselines on development questions, then freeze them before testing. Across 26 core settings, simple policies outperform guarded FBG in accuracy or cost without worsening the other in 15 settings. Guarded FBG improves on the selected fixed budget by this criterion in five. Neither FBG policy shows a statistically resolved accuracy gain at equal call counts across 18 settings (14 core and four crossed-backbone). In our training-size study, small FBG-only gains emerge from 180 training runs in one setting. Choosing stopping points with hindsight improves full-search exact-match accuracy by 4.84 percentage points on average across 14 fully measured settings. Our equal-cost comparisons test whether learned rules capture these exits. The results identify training size, search budget, and tuned simple alternatives as central to evaluating adaptive stopping.<br><br><strong>Keywords:</strong> Iterative retrieval, Search agents, Adaptive stopping, Future-best gain, Evaluation audit, Efficiency
   bibtex: |
     @inproceedings{le2027stopping,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Ha Xuan, Son and Nguyen, Duy},
       title     = {A Selection-Aware Audit of Learned Stopping in Short-Horizon Iterative Retrieval},
-      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027)},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM '27)},
       year      = {2027},
-      address   = {Hong Kong},
+      location  = {Hong Kong, Hong Kong},
+      publisher = {Association for Computing Machinery},
+      address   = {New York, NY, USA},
+      isbn      = {979-8-4007-3117-4},
+      doi       = {10.1145/3862322.3863667},
       note      = {To appear}
     }
 
@@ -188,7 +200,7 @@
     name: "WSDM 2027 (Main Conference; CORE Rank A; acceptance rate: 15.8%)"
     url: "https://wsdm-conference.org/2027/"
     location: "Hong Kong"
-    date: "February 2027"
+    date: "15–19 February 2027"
   tags:
     - text: "Retrieval-Augmented Verification"
       class: "rag"
@@ -196,16 +208,29 @@
       class: "ai"
     - text: "Calibration"
       class: "theory"
-  links: []
+  links:
+    - type: "paper"
+      url: "/publication/WSDM2027-evidencegraph.pdf"
+      icon: "📄"
+    - type: "supplement"
+      url: "/publication/WSDM2027-evidencegraph-supplement.pdf"
+      icon: "📎"
+    - type: "code"
+      url: "https://github.com/lexuanbach/wsdm2027-evidencegraph-audit"
+      icon: "💻"
   abstract: >-
-    Retrieval-augmented verifiers can mistake repeated publication for independent corroboration. We introduce EvidenceGraph, a stagewise framework that measures source lineage, controls repeated evidence, and separates retrieval, aggregation, and calibration decisions. A controlled 40-cluster intervention provides both a diagnosis and a defense. Copying one unsupported source in a fixed 20-slot context raises mean false-claim confidence by 0.339 and 0.327 on two frozen answer backbones. Collapsing passages by recorded origin holds the change below 0.001 and prevents additional false acceptances. A completed two-rater lineage audit reports kappa 0.951 on pair labels and adjusted Rand 0.983 on partitions. Our frozen estimator reaches pair F1 0.967 and cluster ARI 1.000 on constructed evidence, obtains pair F1 0.804 on the audited AVeriTeC subset, and is the strongest tested natural pair classifier overall. EvidenceGraph active selection improves accuracy by 5.7 points and reduces false acceptance by 20.9 points when redundant decoys hide useful evidence. A component study further identifies a diagonal-ridge aggregator with 93.5 percent accuracy and an argmax-preserving calibrator that reduces expected calibration error by 0.058, 0.341, and 0.096 across three natural benchmarks without changing a verdict. These gains also define the operating boundary. Across all natural pools, lineage quality falls to pair F1 0.568 and cluster ARI 0.401, while independence alone does not outperform passive ranking for gold-evidence recall. Our results establish provenance as a measurable control signal and show how to deploy it conservatively. Systems can expose common-origin structure, use redundancy controls in validated regimes, and preserve the verifier's decision boundary when transfer evidence is limited.
+    Ten Web pages may repeat one report rather than provide ten independent pieces of evidence. With EvidenceGraph, we test whether tracing these shared origins helps an agent verify a claim. We distinguish common origin from shared errors: unrelated reports can still mislead the same verifier. We combine mathematical analysis, a blinded human audit, and controlled comparisons on fixed retrieval results from FEVER, HoVer, and AVeriTeC. Pair F1, which measures how well shared-origin pairs are identified, falls from 0.967 on constructed evidence to 0.568 [0.506,0.625] on naturally retrieved evidence. Agreement with human passage groups, measured by the adjusted Rand index, is 0.401 [0.269,0.551] on natural evidence. On 371 held-out constructed cases, uniformly averaging passage scores (support minus refutation) reaches 93.8% accuracy, versus 85.7% for the fixed rule that weights scores by estimated origin. Active selection with lineage gains 5.7 points overall on constructed cases, but loses 15.2 on support-refute mixtures. On natural retrieval results, selecting and grouping passages by estimated origin shows no statistically resolved accuracy gain. Replacing the answer model's verdict with the graph's decision can reduce accuracy. Our results separate origin recovery, evidence selection, and verdict quality. We show why provenance supports source inspection while its value for verification requires matched decision tests.<br><br><strong>Keywords:</strong> Web research agents, Evidence aggregation, Source dependence, Fact verification, Calibration, Misinformation
   bibtex: |
     @inproceedings{le2027evidencegraph,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Ha Xuan, Son and Nguyen, Duy},
       title     = {{EvidenceGraph}: Measuring and Controlling Repeated Evidence in Retrieval-Augmented Verification},
-      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027)},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM '27)},
       year      = {2027},
-      address   = {Hong Kong},
+      location  = {Hong Kong, Hong Kong},
+      publisher = {Association for Computing Machinery},
+      address   = {New York, NY, USA},
+      isbn      = {979-8-4007-3117-4},
+      doi       = {10.1145/3862322.3863670},
       note      = {To appear}
     }
 
@@ -219,7 +244,7 @@
     name: "WSDM 2027 (Findings; CORE Rank A; acceptance rate: 12.6%)"
     url: "https://wsdm-conference.org/2027/"
     location: "Hong Kong"
-    date: "February 2027"
+    date: "15–19 February 2027"
   tags:
     - text: "Misinformation Detection"
       class: "ai"
@@ -227,17 +252,30 @@
       class: "ai"
     - text: "Benchmark Auditing"
       class: "theory"
-  links: []
+  links:
+    - type: "paper"
+      url: "/publication/WSDM2027-propagation.pdf"
+      icon: "📄"
+    - type: "supplement"
+      url: "/publication/WSDM2027-propagation-supplement.pdf"
+      icon: "📎"
+    - type: "code"
+      url: "https://github.com/lexuanbach/wsdm2027-propagation-audit"
+      icon: "💻"
   abstract: >-
-    Text-free misinformation detection often turns to propagation when article or post text is unavailable. Yet public benchmarks preserve incompatible views of propagation, and graph models are rarely tested against strong summaries of the same released information. We audit summary, tabular, and graph families across nine corpora. Four event-list releases provide timestamps and event identifiers but neither retweet edges nor stable cross-cascade identities. On these releases, no evaluated graph neural network has a multiplicity-controlled accuracy advantage over a two-layer multilayer perceptron (MLP) using seven cascade summaries. Our full diagnostic configuration also has no resolved paired advantage over this MLP. Five releases provide retweet trees. We select families on validation data for the two UPFD corpora and retain exploratory test selection for the other three. On UPFD-GossipCop, validation selection picks BiGCN-style and HistGBT, with a paired accuracy difference of 0.013 (95% CI [0.005, 0.020]). Although the interval excludes zero, the difference lies inside our 0.03 equivalence margin. Input controls further localize this gain to released profile attributes rather than attachment patterns. Across generalization tests, future-test macro-F1 falls by 0.18 to 0.27 on PolitiFact and by 0.014 to 0.083 on GossipCop, while cross-corpus transfer is weak. The audit shows how released signals can govern apparent architecture gains. We therefore propose a same-information audit protocol with validation-based selection, paired inference, multiplicity and equivalence reporting, and temporal and cross-corpus evaluation.
+    We audit the predictive value of propagation graphs for text-free misinformation detection. Across nine public data releases, we compare graph models with summaries of size, timing, and user profiles when both receive the same source fields. On four releases containing event lists, no evaluated graph neural network establishes an accuracy advantage over a neural network using seven summary features. The User Preference-aware Fake News Detection (UPFD) datasets provide retweet trees that record how stories spread, together with user-profile features. On UPFD-GossipCop, our BiGCN graph model selected using validation data beats the HistGBT tree-based summary model by 1.3 accuracy points (95% confidence interval: 0.5 to 2.0). This gain falls within the three-point equivalence margin used to measure benchmark resolution. Shuffling profiles reduces performance. Rewiring links while preserving each node's connection count has no resolved effect, although nearly star-shaped trees allow few such changes. UPFD-PolitiFact remains unresolved. Twitter15/16 and Weibo results are exploratory because model selection used test scores. Testing on later stories lowers macro-F1, a classification score averaged across classes, by 0.18 to 0.27 on FakeNewsNet (FNN)-PolitiFact and 0.014 to 0.083 on FNN-GossipCop. Cross-dataset tests also expose limited transfer. Our audit separates summary strength, profile dependence, and generalization.<br><br><strong>Keywords:</strong> Misinformation detection, Propagation cascades, Strong baselines, Benchmark audit, Temporal generalization, Negative results
   bibtex: |
     @inproceedings{le2027propagation,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Ha Xuan, Son and Nguyen, Duy},
       title     = {When Do Propagation Models Beat Cascade Summaries? A Released-Signal Audit of Text-Free Misinformation Detection},
-      booktitle = {Findings of the ACM International Conference on Web Search and Data Mining (WSDM 2027)},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM '27)},
       year      = {2027},
-      address   = {Hong Kong},
-      note      = {To appear}
+      location  = {Hong Kong, Hong Kong},
+      publisher = {Association for Computing Machinery},
+      address   = {New York, NY, USA},
+      isbn      = {979-8-4007-3117-4},
+      doi       = {10.1145/3862322.3863898},
+      note      = {Findings track. To appear}
     }
 
 - id: "40"
