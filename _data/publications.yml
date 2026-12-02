@@ -1,3 +1,111 @@
+- id: "50"
+  pillar: "agents"
+  status: "To appear"
+  number: "[50]"
+  authors: "With Huynh-Gia-Huy Pham, Hoang Nhat Khang Nguyen, Minh Hieu Le & Phat T. Tran-Truong"
+  title: "VeriSAGE: A Research Programme for Verified Agentic Service Composition"
+  venue:
+    name: "ICSOC 2026 (Research Projects Exhibition)"
+    url: "https://icsoc2026.it.p.lodz.pl/"
+    location: "Lodz, Poland"
+    date: "December 2026"
+  tags:
+    - text: "LLM Agents"
+      class: "ai"
+    - text: "Service Composition"
+      class: "nlp"
+    - text: "Formal Verification"
+      class: "verification"
+  links:
+    - type: "paper"
+      url: "/publication/ICSOC2026-verisage.pdf"
+      icon: "📄"
+    - type: "artifact"
+      url: "https://github.com/huypham-cse/VeriSAGE"
+      icon: "💻"
+  abstract: "A plausible service workflow can charge a customer before fraud screening or send personal data to an unauthorised log. We present VeriSAGE, a 24-month research programme that places contract-based admission between large language model (LLM) planning and execution. Our design checks inputs, conditions, ordering, data flows, access policies, and a service-level agreement (SLA) on latency. Failed checks return evidence to guide repair. Our sequential prototype agrees with construction-derived labels on 900 synthetic plans. On a 100-task suite from two hand-built catalogues, verifier feedback improves certified success over blind resampling by 12.3 to 27.6 percentage points across three local LLM planners. These results establish feasibility within the implemented checks. They also expose the next research questions: when feedback helps, how contract errors affect admission, and how latency assumptions survive deployment. We will audit and extend the verifier, build independently labelled benchmarks, and evaluate richer workflows and runtime integration. Our goal is a reusable admission layer whose guarantees have explicit assumptions and whose practical value can be measured."
+  bibtex: |
+    @inproceedings{pham2026verisage,
+      author    = {Pham, Huynh-Gia-Huy and Nguyen, Hoang Nhat Khang and Le, Minh Hieu and Tran-Truong, Phat T. and Le, Xuan-Bach},
+      title     = {VeriSAGE: A Research Programme for Verified Agentic Service Composition},
+      booktitle = {ICSOC 2026 Workshops: Research Projects Exhibition},
+      year      = {2026},
+      publisher = {Springer},
+      address   = {Lodz, Poland},
+      note      = {To appear}
+    }
+
+- id: "49"
+  pillar: "quantum"
+  status: "To appear"
+  number: "[49]"
+  authors: "With Hoang Nhat Khang Nguyen, Minh Hieu Le, Huynh-Gia-Huy Pham & Phat T. Tran-Truong"
+  title: "WireProof: Verifiable Post-Quantum Cryptography Migration for Service Ecosystems"
+  venue:
+    name: "ICSOC 2026 (Research Projects Exhibition)"
+    url: "https://icsoc2026.it.p.lodz.pl/"
+    location: "Lodz, Poland"
+    date: "December 2026"
+  tags:
+    - text: "Post-Quantum Cryptography"
+      class: "quantum"
+    - text: "Service Contracts"
+      class: "verification"
+    - text: "Runtime Evidence"
+      class: "theory"
+  links:
+    - type: "paper"
+      url: "/publication/ICSOC2026-wireproof.pdf"
+      icon: "📄"
+    - type: "artifact"
+      url: "https://github.com/lexuanbach/wireproof-artifact"
+      icon: "💻"
+  abstract: "WireProof is a proposed 24-month research programme on verifying post-quantum cryptography (PQC) migration in service ecosystems. During a rolling update, upgraded instances can serve new connections while older connections retain their original protection. We propose runtime service contracts that attribute evidence to specific operations and deployments, state which connections an assessment covers, and track when its verdict can still guide decisions. A local prototype exercised six scenarios in 60 mutually authenticated Transport Layer Security (TLS) trials. An independent parser checked the key-establishment group on all 90 successful connections. We plan to build a single-cluster observer and verdict ledger, check their invariants, and measure accuracy, coverage, stale-assurance duration, and cost against a version-aware runtime monitor. We seek collaborators for independent reproduction, service-mesh validation, and review of the contract model."
+  bibtex: |
+    @inproceedings{nguyen2026wireproof,
+      author    = {Nguyen, Hoang Nhat Khang and Le, Minh Hieu and Pham, Huynh-Gia-Huy and Tran-Truong, Phat T. and Le, Xuan-Bach},
+      title     = {WireProof: Verifiable Post-Quantum Cryptography Migration for Service Ecosystems},
+      booktitle = {ICSOC 2026 Workshops: Research Projects Exhibition},
+      year      = {2026},
+      publisher = {Springer},
+      address   = {Lodz, Poland},
+      note      = {To appear}
+    }
+
+- id: "48"
+  pillar: "applied"
+  status: "To appear"
+  number: "[48]"
+  authors: "With Phat T. Tran-Truong & Xuan Son Ha"
+  title: "DTaaS: Digital Twin as a Service for Patient-Centric Healthcare System"
+  venue:
+    name: "ICSOC 2026 (ASOCA Workshop)"
+    url: "https://icsoc2026.it.p.lodz.pl/"
+    location: "Lodz, Poland"
+    date: "December 2026"
+  tags:
+    - text: "Digital Twins"
+      class: "ai"
+    - text: "Healthcare"
+      class: "nlp"
+    - text: "Privacy-Preserving Computation"
+      class: "verification"
+  links:
+    - type: "paper"
+      url: "/publication/ICSOC2026-dtaas.pdf"
+      icon: "📄"
+  abstract: "Patient Digital Twins (PDTs) promise continuous, personalised healthcare analytics, yet existing service platforms do not jointly deliver fine-grained consent governance, privacy-preserving query execution, and verifiable service composition. We present DTaaS, a Digital Twin as a Service architecture whose scientific contribution is a consent-gated, class-based privacy-routing service abstraction: each clinical request is a typed invocation whose admission is mediated by an on-chain consent oracle and whose backend is drawn from a privacy-mechanism algebra {CKKS-HE, TEE, HE ⊕ DP} under provably order-sensitive composition rules. We prove the router sound (every admitted invocation satisfies its consent, purpose, confidentiality, differential-privacy, k-anonymity, and audit obligations) and complete (every compliant invocation is admitted)—a decision procedure for the compliance predicate, verified by property-based testing."
+  bibtex: |
+    @inproceedings{trantruong2026dtaas,
+      author    = {Tran-Truong, Phat T. and Ha, Xuan Son and Le, Xuan-Bach},
+      title     = {DTaaS: Digital Twin as a Service for Patient-Centric Healthcare System},
+      booktitle = {11th Workshop on Adaptive Service-oriented and Cloud Applications (ASOCA), ICSOC 2026 Workshops},
+      year      = {2026},
+      publisher = {Springer},
+      address   = {Lodz, Poland},
+      note      = {To appear}
+    }
+
 # Rankings: ICORE2026, https://portal.core.edu.au/conf-ranks/61/ (AsiaCCS)
 # and https://portal.core.edu.au/conf-ranks/?search=KDD&by=all&source=all (KDD).
 # Acceptance figures: PC decision notices dated 13 November 2026.
@@ -533,6 +641,9 @@
     - type: "artifact"
       url: "https://github.com/lexuanbach/quantumtrustkg"
       icon: "💻"
+    - type: "supplement"
+      url: "/publication/ICSOC2026-quantumtrustkg-supplement.pdf"
+      icon: "📎"
   abstract: "Post-quantum migration requires a service mesh to choose cryptographic profiles as endpoint capabilities, policies, threats, and evidence freshness change. Static mesh settings and policy-as-code enforce a posture once it is chosen, but neither makes that choice for each service edge.<br><br>We present <strong>QuantumTrustKG</strong>, a provenance-aware, graph-backed control-plane framework for edge-specific selection. For each communication edge, its Quantum Trust Protocol Orchestration (<strong>QTPO</strong>) procedure removes profiles that fail a capability, policy, threat, or freshness gate, ranks the rest by cost, and blocks promotion if none is admissible. We mechanize the control-plane guarantees in Coq/Rocq and implement QTPO as a Kubernetes/Istio controller.<br><br>In a controlled comparison on 200-service meshes, QTPO records no unsafe promotions and 96.5% <em>declared-label policy compliance</em>, while service-level and opportunistic baselines promote unsafely on 3.4&ndash;13.7% of edges. On sampled production service topologies of up to 2000 services, the service-level crypto-agility and per-endpoint baselines record 37&ndash;60% and QTPO stays at zero. The compliance metric reads the same declared labels that drive the controller. It therefore scores control-plane decisions and cannot show which cryptography is negotiated on the wire.<br><br><strong>Keywords:</strong> Service orchestration, Microservices, Knowledge graphs, Service mesh, Post-quantum cryptography, Crypto-agility"
   bibtex: |
     @inproceedings{le2026quantumtrustkg,
@@ -571,6 +682,9 @@
     - type: "artifact"
       url: "https://github.com/lexuanbach/deon"
       icon: "💻"
+    - type: "supplement"
+      url: "/publication/ICSOC2026-deon-supplement.pdf"
+      icon: "📎"
   abstract: "Large language models increasingly orchestrate services, but attacker-controlled inputs can induce access-control violations, data leakage, omitted mandatory steps, and quota overruns. Prompt-based defences reduce these failures without eliminating them.<br><br>We place two runtime checks between an untrusted proposer and service execution. Our <strong>deontic policy automaton</strong> checks each proposed action against explicit permissions, prohibitions, and obligations. Under correct catalogue labels, complete mediation, and an adequate policy, no action violating the policy&rsquo;s safety fragment executes. Terminally pending obligations are detected but cannot be forced. A mislabelled action falls outside this guarantee. Our <strong>conformal guard</strong> handles residual violations, and we calibrate its detector threshold on labelled data. The pass-through bound holds only while deployment violation scores stay exchangeable with calibration scores, and adaptive low-scoring rewrites break it and are admitted.<br><br>On <strong>Deon-Bench</strong>, the automaton agrees with ground truth on 100% of 900 traces across six violation classes. For content egress that the policy cannot identify, the calibrated layer admits 8.9% of leaks against a 10% target, rising to 32.8% under adaptive obfuscation. Across six proposer models, our guard reduces attack success for policy-expressible injections from 87&ndash;100% to 0%, with microsecond-scale monitoring overhead.<br><br><strong>Keywords:</strong> Agentic service composition, Runtime verification, Conformal prediction, Prompt injection, Deontic logic"
   bibtex: |
     @inproceedings{le2026deon,
@@ -609,6 +723,9 @@
     - type: "artifact"
       url: "https://github.com/lexuanbach/lexi"
       icon: "💻"
+    - type: "supplement"
+      url: "/publication/ICSOC2026-lexi-supplement.pdf"
+      icon: "📎"
   abstract: "A service spanning cloud, edge, and serverless nodes must balance latency, data exposure, carbon, and cost, which operators may rank strictly, e.g., meeting a latency SLO first. Weighted sums approximate such a ranking only with deployment-specific weights, and their decisions change when an objective&rsquo;s numerical scale is misestimated.<br><br>We present <strong>Lexi</strong>, a continuum orchestrator applying a thresholded lexicographic rule to predictions of an off-policy counterfactual outcome model, which assumes objectives decompose across stages. We instantiate the rule as SLO &succ; privacy &succ; carbon &succ; cost and use a simple topological privacy proxy only to separate placements already tied on the SLO.<br><br>In a 15-seed simulation, Lexi needs no weights and reaches 1.46% SLO violations with PII exposure 0.05, comparable to hand-calibrated and SLO-constrained weighted sums. An untuned sum reaches 23% SLO violations and 1.94 PII exposure, and only one of 84 tested weightings meets a modest target. Under-scaling privacy 10&times; raises the tuned and constrained baselines&rsquo; exposure to 1.85 and 1.84 of two stages, respectively. Lexi is unchanged. The evidence covers one simulated application under the additive no-interference assumption.<br><br><strong>Keywords:</strong> Service orchestration, Cloud-edge-serverless continuum, Lexicographic optimisation, Scale invariance"
   bibtex: |
     @inproceedings{le2026lexi,
