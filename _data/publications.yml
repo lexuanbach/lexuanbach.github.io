@@ -1,3 +1,106 @@
+- id: '53'
+  pillar: agents
+  status: To appear
+  number: '[53]'
+  authors: With Phat T. Tran-Truong, Duy Nguyen & Ngoc Khanh Tran Nguyen
+  title: 'Artifact for ''Deon: Runtime Guards for Policy-Safe Agentic Service Composition under Attack'''
+  venue:
+    name: ICSOC 2026 (Artifact Track)
+    url: https://icsoc2026.it.p.lodz.pl/call-artifacts.html
+    location: Lodz, Poland
+    date: December 2026
+  publication_details: Verified Artifact · Accepted artifact paper; publication DOI pending. Zenodo DOI identifies the software archive.
+  tags:
+  - text: Verified Artifact
+    class: verification
+  links:
+  - type: paper
+    url: /publication/ICSOC2026-deon-artifact.pdf
+    icon: 📄
+  - type: artifact
+    url: https://github.com/lexuanbach/deon
+    icon: 💻
+  - type: archive DOI
+    url: https://doi.org/10.5281/zenodo.23031587
+    icon: 📦
+  abstract: 'An agent can advance a user’s task while violating a service policy. Deon checks actions before execution: a state machine tracks permissions and obligations, while labelled examples calibrate content-violation thresholds. Our artifact provides code, generated benchmarks, scripts, and results. Experiments without language models use one CPU core; optional model runs test defences against prompt injection, malicious instructions embedded in agent inputs. Automated checks link 239 published values to evidence. We specify each command’s outputs and distinguish fresh stochastic runs from archived summaries.'
+  bibtex: |
+    @inproceedings{le2026deonartifact,
+      author = {Le, Xuan-Bach and Tran-Truong, Phat T. and Nguyen, Duy and Nguyen, Ngoc Khanh Tran},
+      title = {Artifact for 'Deon: Runtime Guards for Policy-Safe Agentic Service Composition under Attack'},
+      booktitle = {ICSOC 2026 Artifact Track},
+      year = {2026},
+      note = {Accepted, Verified Artifact; software archive DOI: 10.5281/zenodo.23031587}
+    }
+- id: '52'
+  pillar: applied
+  status: To appear
+  number: '[52]'
+  authors: With Phat T. Tran-Truong, Duy Nguyen & Ngoc Khanh Tran Nguyen
+  title: 'Artifact for ''Lexi: Priority-First Service Orchestration'''
+  venue:
+    name: ICSOC 2026 (Artifact Track)
+    url: https://icsoc2026.it.p.lodz.pl/call-artifacts.html
+    location: Lodz, Poland
+    date: December 2026
+  publication_details: Open Artifact · Accepted artifact paper; publication DOI pending. Zenodo DOI identifies the software archive.
+  tags:
+  - text: Open Artifact
+    class: verification
+  links:
+  - type: paper
+    url: /publication/ICSOC2026-lexi-artifact.pdf
+    icon: 📄
+  - type: artifact
+    url: https://github.com/lexuanbach/lexi
+    icon: 💻
+  - type: archive DOI
+    url: https://doi.org/10.5281/zenodo.23032080
+    icon: 📦
+  abstract: Service placement must reconcile latency, privacy, carbon emissions, and cost. Lexi resolves these objectives in priority order, retaining candidates within a chosen tolerance at each step. Our artifact provides a simulator, controllers, comparison methods, carbon and workload excerpts, and experiment scripts. Main and extended studies run on one CPU core. Checks link 214 paper claims and 97 code-base claims to files and commands; a worked example traces successive filters. We report reproducible numerical outcomes for the supplied simulation model and candidate sets, assessing host-dependent timings separately.
+  bibtex: |
+    @inproceedings{le2026lexiartifact,
+      author = {Le, Xuan-Bach and Tran-Truong, Phat T. and Nguyen, Duy and Nguyen, Ngoc Khanh Tran},
+      title = {Artifact for 'Lexi: Priority-First Service Orchestration'},
+      booktitle = {ICSOC 2026 Artifact Track},
+      year = {2026},
+      note = {Accepted, Open Artifact; software archive DOI: 10.5281/zenodo.23032080}
+    }
+- id: '51'
+  pillar: quantum
+  status: To appear
+  number: '[51]'
+  authors: With Phat T. Tran-Truong, Duy Nguyen, Ngoc Khanh Tran Nguyen & Xuan Son Ha
+  title: 'Artifact for ''QuantumTrustKG: Provenance-Aware Orchestration for Quantum-Safe Microservices'''
+  venue:
+    name: ICSOC 2026 (Artifact Track)
+    url: https://icsoc2026.it.p.lodz.pl/call-artifacts.html
+    location: Lodz, Poland
+    date: December 2026
+  publication_details: Open Artifact · Accepted artifact paper; publication DOI pending. Zenodo DOI identifies the software archive.
+  tags:
+  - text: Open Artifact
+    class: verification
+  links:
+  - type: paper
+    url: /publication/ICSOC2026-quantumtrustkg-artifact.pdf
+    icon: 📄
+  - type: artifact
+    url: https://github.com/lexuanbach/quantumtrustkg
+    icon: 💻
+  - type: archive DOI
+    url: https://doi.org/10.5281/zenodo.23032205
+    icon: 📦
+  abstract: 'Post-quantum cryptography is designed to resist quantum-computer attacks. QuantumTrustKG coordinates its adoption across services by selecting cryptographic profiles from declared capabilities and provenance, the source and freshness of evidence. Our artifact provides a Go controller, proofs, experimental drivers, Alibaba service graphs, and result scripts. Readers can rerun selection experiments and cryptographic handshakes, the exchanges that establish secure connections. Automated checks cover 74 claim groups and 414 values. We distinguish recomputed results, archived observations, and modelled costs: compliance measures declared requirements, while OpenSSL trials inspect the cryptography negotiated.'
+  bibtex: |
+    @inproceedings{le2026quantumtrustkgartifact,
+      author = {Le, Xuan-Bach and Tran-Truong, Phat T. and Nguyen, Duy and Nguyen, Ngoc Khanh Tran and Ha, Xuan Son},
+      title = {Artifact for 'QuantumTrustKG: Provenance-Aware Orchestration for Quantum-Safe Microservices'},
+      booktitle = {ICSOC 2026 Artifact Track},
+      year = {2026},
+      note = {Accepted, Open Artifact; software archive DOI: 10.5281/zenodo.23032205}
+    }
+
 - id: "50"
   pillar: "agents"
   status: "To appear"
@@ -228,6 +331,7 @@
   status: "To appear"
   number: "[44]"
   authors: "With Phat T. Tran-Truong, Son Ha Xuan & Nghia Duong-Trung"
+  publication_details: "ISBN 979-8-4007-3117-4 · DOI assigned by ACM; to appear"
   title: "Stability Across Environments, Not Resamples: Noise-Corrected Symbolic Pattern Mining"
   venue:
     name: "WSDM 2027 (Main Conference; CORE Rank A; acceptance rate: 15.8%)"
@@ -245,6 +349,9 @@
     - type: "paper"
       url: "/publication/WSDM2027-stability-pattern-mining.pdf"
       icon: "📄"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3862322.3863602"
+      icon: "🔗"
   abstract: >-
     Pattern mining returns human-readable rules that analysts act on outside the sample that produced them, yet real data pool heterogeneous environments — sites, months, cohorts — so a rule that wins on pooled association may encode an environment-specific shortcut; every symbolic miner that penalizes a dispersion measures it within one sample, across resamples that are exchangeable by construction, and so cannot see shift. We propose SCPM, which estimates each candidate conjunction's risk-difference contrast separately inside every environment and ranks by mean contrast minus a cross-environment dispersion penalty — corrected, because the observed spread of those estimates is largely their own sampling error, so we penalize instead the random-effects heterogeneity that survives the noise floor. Branch-and-bound returns the exact top-K ranking under an admissible bound derived for that corrected score. We evaluate on eleven public datasets (66 leave-one-environment folds) spanning clinical, e-commerce, recommendation and geographic sources, comparing twelve ranking rules over one shared candidate pool under an explicit environment-leakage protocol. All seven environment-aware criteria rank ahead of all five within-sample criteria without overlap; SCPM lowers held-out-inclusive contrast dispersion against pooled ranking on all eleven datasets and 65 of 66 folds (p=0.001), and lowers transfer error at the unseen environment on 9 of 11 (p=0.019). Removing the noise floor leaves the score far less sensitive to its weight, retaining 78% of its mean contrast at a sixfold overshoot against 57% uncorrected, and its selections are insensitive to the heterogeneity estimator. SCPM makes cross-environment stability a practical screen wherever readable rules must travel.
   bibtex: |
@@ -254,7 +361,9 @@
       booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027)},
       year      = {2027},
       address   = {Hong Kong},
-      note      = {To appear}
+      note      = {To appear},
+      doi       = {10.1145/3862322.3863602},
+      isbn      = {979-8-4007-3117-4},
     }
 
 - id: "43"
@@ -262,6 +371,7 @@
   status: "To appear"
   number: "[43]"
   authors: "With Phat T. Tran-Truong, Son Ha Xuan & Duy Nguyen"
+  publication_details: "ISBN 979-8-4007-3117-4 · DOI assigned by ACM; to appear"
   title: "A Selection-Aware Audit of Learned Stopping in Short-Horizon Iterative Retrieval"
   venue:
     name: "WSDM 2027 (Main Conference; CORE Rank A; acceptance rate: 15.8%)"
@@ -285,6 +395,9 @@
     - type: "code"
       url: "https://github.com/lexuanbach/wsdm2027-learned-stopping-audit"
       icon: "💻"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3862322.3863667"
+      icon: "🔗"
   abstract: >-
     An extra search can uncover a missing fact or lead an agent away from a correct answer. We test whether learned stopping rules improve accuracy over simple rules at comparable cost. We separate useful stopping opportunities, predictive signal quality, and the value of acting on those signals. We compare four signals on recorded runs of at most four searches. Future-best gain (FBG) measures the largest improvement available later in a run. We use its predicted value alone or with a guard that also requires a repeated answer. We select thresholds and simple baselines on development questions, then freeze them before testing. Across 26 core settings, simple policies outperform guarded FBG in accuracy or cost without worsening the other in 15 settings. Guarded FBG improves on the selected fixed budget by this criterion in five. Neither FBG policy shows a statistically resolved accuracy gain at equal call counts across 18 settings (14 core and four crossed-backbone). In our training-size study, small FBG-only gains emerge from 180 training runs in one setting. Choosing stopping points with hindsight improves full-search exact-match accuracy by 4.84 percentage points on average across 14 fully measured settings. Our equal-cost comparisons test whether learned rules capture these exits. The results identify training size, search budget, and tuned simple alternatives as central to evaluating adaptive stopping.<br><br><strong>Keywords:</strong> Iterative retrieval, Search agents, Adaptive stopping, Future-best gain, Evaluation audit, Efficiency
   bibtex: |
@@ -306,6 +419,7 @@
   status: "To appear"
   number: "[42]"
   authors: "With Phat T. Tran-Truong, Son Ha Xuan & Duy Nguyen"
+  publication_details: "ISBN 979-8-4007-3117-4 · DOI assigned by ACM; to appear"
   title: "EvidenceGraph: Measuring and Controlling Repeated Evidence in Retrieval-Augmented Verification"
   venue:
     name: "WSDM 2027 (Main Conference; CORE Rank A; acceptance rate: 15.8%)"
@@ -329,6 +443,9 @@
     - type: "code"
       url: "https://github.com/lexuanbach/wsdm2027-evidencegraph-audit"
       icon: "💻"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3862322.3863670"
+      icon: "🔗"
   abstract: >-
     Ten Web pages may repeat one report rather than provide ten independent pieces of evidence. With EvidenceGraph, we test whether tracing these shared origins helps an agent verify a claim. We distinguish common origin from shared errors: unrelated reports can still mislead the same verifier. We combine mathematical analysis, a blinded human audit, and controlled comparisons on fixed retrieval results from FEVER, HoVer, and AVeriTeC. Pair F1, which measures how well shared-origin pairs are identified, falls from 0.967 on constructed evidence to 0.568 [0.506,0.625] on naturally retrieved evidence. Agreement with human passage groups, measured by the adjusted Rand index, is 0.401 [0.269,0.551] on natural evidence. On 371 held-out constructed cases, uniformly averaging passage scores (support minus refutation) reaches 93.8% accuracy, versus 85.7% for the fixed rule that weights scores by estimated origin. Active selection with lineage gains 5.7 points overall on constructed cases, but loses 15.2 on support-refute mixtures. On natural retrieval results, selecting and grouping passages by estimated origin shows no statistically resolved accuracy gain. Replacing the answer model's verdict with the graph's decision can reduce accuracy. Our results separate origin recovery, evidence selection, and verdict quality. We show why provenance supports source inspection while its value for verification requires matched decision tests.<br><br><strong>Keywords:</strong> Web research agents, Evidence aggregation, Source dependence, Fact verification, Calibration, Misinformation
   bibtex: |
@@ -350,6 +467,7 @@
   status: "To appear"
   number: "[41]"
   authors: "With Phat T. Tran-Truong, Son Ha Xuan & Duy Nguyen"
+  publication_details: "ISBN 979-8-4007-3117-4 · DOI assigned by ACM; to appear"
   title: "When Do Propagation Models Beat Cascade Summaries? A Released-Signal Audit of Text-Free Misinformation Detection"
   venue:
     name: "WSDM 2027 (Findings; CORE Rank A; acceptance rate: 12.6%)"
@@ -373,6 +491,9 @@
     - type: "code"
       url: "https://github.com/lexuanbach/wsdm2027-propagation-audit"
       icon: "💻"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3862322.3863898"
+      icon: "🔗"
   abstract: >-
     We audit the predictive value of propagation graphs for text-free misinformation detection. Across nine public data releases, we compare graph models with summaries of size, timing, and user profiles when both receive the same source fields. On four releases containing event lists, no evaluated graph neural network establishes an accuracy advantage over a neural network using seven summary features. The User Preference-aware Fake News Detection (UPFD) datasets provide retweet trees that record how stories spread, together with user-profile features. On UPFD-GossipCop, our BiGCN graph model selected using validation data beats the HistGBT tree-based summary model by 1.3 accuracy points (95% confidence interval: 0.5 to 2.0). This gain falls within the three-point equivalence margin used to measure benchmark resolution. Shuffling profiles reduces performance. Rewiring links while preserving each node's connection count has no resolved effect, although nearly star-shaped trees allow few such changes. UPFD-PolitiFact remains unresolved. Twitter15/16 and Weibo results are exploratory because model selection used test scores. Testing on later stories lowers macro-F1, a classification score averaged across classes, by 0.18 to 0.27 on FakeNewsNet (FNN)-PolitiFact and 0.014 to 0.083 on FNN-GossipCop. Cross-dataset tests also expose limited transfer. Our audit separates summary strength, profile dependence, and generalization.<br><br><strong>Keywords:</strong> Misinformation detection, Propagation cascades, Strong baselines, Benchmark audit, Temporal generalization, Negative results
   bibtex: |
@@ -621,9 +742,10 @@
 
 - id: "34"
   pillar: "quantum"
-  status: "To appear"
+  status: "Published"
   number: "[34]"
   authors: "With Phat T. Tran-Truong, Duy Nguyen, Ngoc-Khanh-Tran Nguyen & Son Ha Xuan"
+  publication_details: "LNCS 17320 · pp. 416–425 · 2027 · ISBN 9789819286058 · ISSN 0302-9743 · First Online: 30 November 2026"
   title: "QuantumTrustKG: Provenance-Aware Orchestration for Quantum-Safe Microservices"
   venue:
     name: "ICSOC 2026 (Main Track, CORE Rank A, Acceptance Rate: 64/240, 27%)"
@@ -647,24 +769,33 @@
     - type: "supplement"
       url: "/publication/ICSOC2026-quantumtrustkg-supplement.pdf"
       icon: "📎"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-8606-5_30"
+      icon: "🔗"
   abstract: "Post-quantum migration requires a service mesh to choose cryptographic profiles as endpoint capabilities, policies, threats, and evidence freshness change. Static mesh settings and policy-as-code enforce a posture once it is chosen, but neither makes that choice for each service edge.<br><br>We present <strong>QuantumTrustKG</strong>, a provenance-aware, graph-backed control-plane framework for edge-specific selection. For each communication edge, its Quantum Trust Protocol Orchestration (<strong>QTPO</strong>) procedure removes profiles that fail a capability, policy, threat, or freshness gate, ranks the rest by cost, and blocks promotion if none is admissible. We mechanize the control-plane guarantees in Coq/Rocq and implement QTPO as a Kubernetes/Istio controller.<br><br>In a controlled comparison on 200-service meshes, QTPO records no unsafe promotions and 96.5% <em>declared-label policy compliance</em>, while service-level and opportunistic baselines promote unsafely on 3.4&ndash;13.7% of edges. On sampled production service topologies of up to 2000 services, the service-level crypto-agility and per-endpoint baselines record 37&ndash;60% and QTPO stays at zero. The compliance metric reads the same declared labels that drive the controller. It therefore scores control-plane decisions and cannot show which cryptography is negotiated on the wire.<br><br><strong>Keywords:</strong> Service orchestration, Microservices, Knowledge graphs, Service mesh, Post-quantum cryptography, Crypto-agility"
   bibtex: |
     @inproceedings{le2026quantumtrustkg,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Nguyen, Duy and Nguyen, Ngoc Khanh Tran and Ha, Xuan Son},
       title     = {QuantumTrustKG: Provenance-Aware Orchestration for Quantum-Safe Microservices},
       booktitle = {Proceedings of the 24th International Conference on Service-Oriented Computing (ICSOC 2026)},
-      year      = {2026},
+      year      = {2027},
       series    = {Lecture Notes in Computer Science},
       publisher = {Springer},
       address   = {Lodz, Poland},
-      note      = {Artifact: \url{https://github.com/lexuanbach/quantumtrustkg}}
+      note      = {Artifact: \url{https://github.com/lexuanbach/quantumtrustkg}},
+      doi       = {10.1007/978-981-92-8606-5_30},
+      pages     = {416--425},
+      volume    = {17320},
+      isbn      = {9789819286058},
+      issn      = {0302-9743},
     }
 
 - id: "33"
   pillar: "agents"
-  status: "To appear"
+  status: "Published"
   number: "[33]"
   authors: "With Phat T. Tran-Truong, Duy Nguyen & Ngoc-Khanh-Tran Nguyen"
+  publication_details: "LNCS 17320 · pp. 396–405 · 2027 · ISBN 9789819286058 · ISSN 0302-9743 · First Online: 30 November 2026"
   title: "Deon: Runtime Guards for Policy-Safe Agentic Service Composition under Attack"
   venue:
     name: "ICSOC 2026 (Main Track, CORE Rank A, Acceptance Rate: 64/240, 27%)"
@@ -688,24 +819,33 @@
     - type: "supplement"
       url: "/publication/ICSOC2026-deon-supplement.pdf"
       icon: "📎"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-8606-5_28"
+      icon: "🔗"
   abstract: "Large language models increasingly orchestrate services, but attacker-controlled inputs can induce access-control violations, data leakage, omitted mandatory steps, and quota overruns. Prompt-based defences reduce these failures without eliminating them.<br><br>We place two runtime checks between an untrusted proposer and service execution. Our <strong>deontic policy automaton</strong> checks each proposed action against explicit permissions, prohibitions, and obligations. Under correct catalogue labels, complete mediation, and an adequate policy, no action violating the policy&rsquo;s safety fragment executes. Terminally pending obligations are detected but cannot be forced. A mislabelled action falls outside this guarantee. Our <strong>conformal guard</strong> handles residual violations, and we calibrate its detector threshold on labelled data. The pass-through bound holds only while deployment violation scores stay exchangeable with calibration scores, and adaptive low-scoring rewrites break it and are admitted.<br><br>On <strong>Deon-Bench</strong>, the automaton agrees with ground truth on 100% of 900 traces across six violation classes. For content egress that the policy cannot identify, the calibrated layer admits 8.9% of leaks against a 10% target, rising to 32.8% under adaptive obfuscation. Across six proposer models, our guard reduces attack success for policy-expressible injections from 87&ndash;100% to 0%, with microsecond-scale monitoring overhead.<br><br><strong>Keywords:</strong> Agentic service composition, Runtime verification, Conformal prediction, Prompt injection, Deontic logic"
   bibtex: |
     @inproceedings{le2026deon,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Nguyen, Duy and Nguyen, Ngoc Khanh Tran},
       title     = {Deon: Runtime Guards for Policy-Safe Agentic Service Composition under Attack},
       booktitle = {Proceedings of the 24th International Conference on Service-Oriented Computing (ICSOC 2026)},
-      year      = {2026},
+      year      = {2027},
       series    = {Lecture Notes in Computer Science},
       publisher = {Springer},
       address   = {Lodz, Poland},
-      note      = {Artifact: \url{https://github.com/lexuanbach/deon}}
+      note      = {Artifact: \url{https://github.com/lexuanbach/deon}},
+      doi       = {10.1007/978-981-92-8606-5_28},
+      pages     = {396--405},
+      volume    = {17320},
+      isbn      = {9789819286058},
+      issn      = {0302-9743},
     }
 
 - id: "32"
   pillar: "applied"
-  status: "To appear"
+  status: "Published"
   number: "[32]"
   authors: "With Phat T. Tran-Truong, Duy Nguyen & Ngoc-Khanh-Tran Nguyen"
+  publication_details: "LNCS 17320 · pp. 406–415 · 2027 · ISBN 9789819286058 · ISSN 0302-9743 · First Online: 30 November 2026"
   title: "Lexi: Priority-First Service Orchestration"
   venue:
     name: "ICSOC 2026 (Main Track, CORE Rank A, Acceptance Rate: 64/240, 27%)"
@@ -729,24 +869,33 @@
     - type: "supplement"
       url: "/publication/ICSOC2026-lexi-supplement.pdf"
       icon: "📎"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-8606-5_29"
+      icon: "🔗"
   abstract: "A service spanning cloud, edge, and serverless nodes must balance latency, data exposure, carbon, and cost, which operators may rank strictly, e.g., meeting a latency SLO first. Weighted sums approximate such a ranking only with deployment-specific weights, and their decisions change when an objective&rsquo;s numerical scale is misestimated.<br><br>We present <strong>Lexi</strong>, a continuum orchestrator applying a thresholded lexicographic rule to predictions of an off-policy counterfactual outcome model, which assumes objectives decompose across stages. We instantiate the rule as SLO &succ; privacy &succ; carbon &succ; cost and use a simple topological privacy proxy only to separate placements already tied on the SLO.<br><br>In a 15-seed simulation, Lexi needs no weights and reaches 1.46% SLO violations with PII exposure 0.05, comparable to hand-calibrated and SLO-constrained weighted sums. An untuned sum reaches 23% SLO violations and 1.94 PII exposure, and only one of 84 tested weightings meets a modest target. Under-scaling privacy 10&times; raises the tuned and constrained baselines&rsquo; exposure to 1.85 and 1.84 of two stages, respectively. Lexi is unchanged. The evidence covers one simulated application under the additive no-interference assumption.<br><br><strong>Keywords:</strong> Service orchestration, Cloud-edge-serverless continuum, Lexicographic optimisation, Scale invariance"
   bibtex: |
     @inproceedings{le2026lexi,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Nguyen, Duy and Nguyen, Ngoc Khanh Tran},
       title     = {Lexi: Priority-First Service Orchestration},
       booktitle = {Proceedings of the 24th International Conference on Service-Oriented Computing (ICSOC 2026)},
-      year      = {2026},
+      year      = {2027},
       series    = {Lecture Notes in Computer Science},
       publisher = {Springer},
       address   = {Lodz, Poland},
-      note      = {Artifact: \url{https://github.com/lexuanbach/lexi}}
+      note      = {Artifact: \url{https://github.com/lexuanbach/lexi}},
+      doi       = {10.1007/978-981-92-8606-5_29},
+      pages     = {406--415},
+      volume    = {17320},
+      isbn      = {9789819286058},
+      issn      = {0302-9743},
     }
 
 - id: "31"
   pillar: "agents"
-  status: "To appear"
+  status: "Published"
   number: "[31]"
   authors: "With Phat T. Tran-Truong & Son Ha Xuan"
+  publication_details: "LNCS 17321 · pp. 337–347 · 2027 · ISBN 9789819286089 · ISSN 0302-9743 · First Online: 01 December 2026"
   title: "A Failure-Mode Taxonomy for LLM-Agent Services: An Empirical Mining Study"
   venue:
     name: "ICSOC 2026 (Main Track, CORE Rank A, Acceptance Rate: 64/240, 27%)"
@@ -767,24 +916,33 @@
     - type: "artifact"
       url: "https://github.com/LeoTTTPhat/FMTAX"
       icon: "💻"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-8609-6_23"
+      icon: "🔗"
   abstract: "LLM-agent frameworks increasingly run as service components that call remote model providers and tool servers, yet service-oriented computing (SOC) lacks an empirically grounded vocabulary for how they fail.<br><br>We present <strong>FMTAX</strong>, a taxonomy of 22 failure classes in seven groups, built by coding 720 closed GitHub issues from six repositories of four ecosystems (LangChain, LlamaIndex, MCP, CrewAI) and checked for coverage on 240 held-out issues from four further ecosystems. Labels from two rule coders are calibrated against a human-coded anchor (&kappa;&nbsp;=&nbsp;0.70) and an independent LLM annotator.<br><br>Up to 40% of the issues are agent-specific; both references indicate that the rule coders over- rather than under-assign such codes. Across all raters, 66&ndash;82% of agent-specific failures arise at the agent&rsquo;s service boundaries &mdash; the tool contract and the provider and tool-server links &mdash; led by tool-argument malformation and provider-error propagation. Ecosystems differ in their agent-specific share and in two classes that survive a like-for-like sampling check. Weighting a mapping from failure classes to SOC resilience patterns by observed prevalence, three boundary patterns (schema validation, error normalisation, timeout with retry) are candidate mitigations for 70% of agent-specific issues &mdash; a testable hypothesis for framework design. Corpus, codebook, and pipeline are released.<br><br><strong>Keywords:</strong> LLM agents, Service-oriented computing, Failure-mode taxonomy, Mining software repositories, Resilience patterns"
   bibtex: |
     @inproceedings{trantruong2026fmtax,
       author    = {Tran-Truong, Phat T. and Le, Xuan-Bach and Ha, Xuan Son},
       title     = {A Failure-Mode Taxonomy for {LLM}-Agent Services: An Empirical Mining Study},
       booktitle = {Proceedings of the 24th International Conference on Service-Oriented Computing (ICSOC 2026)},
-      year      = {2026},
+      year      = {2027},
       series    = {Lecture Notes in Computer Science},
       publisher = {Springer},
       address   = {Lodz, Poland},
-      note      = {Artifact: \url{https://github.com/LeoTTTPhat/FMTAX}}
+      note      = {Artifact: \url{https://github.com/LeoTTTPhat/FMTAX}},
+      doi       = {10.1007/978-981-92-8609-6_23},
+      pages     = {337--347},
+      volume    = {17321},
+      isbn      = {9789819286089},
+      issn      = {0302-9743},
     }
 
 - id: "30"
   pillar: "applied"
-  status: "To appear"
+  status: "Published"
   number: "[30]"
   authors: "With Son Ha Xuan, Phat T. Tran-Truong, Minh B. Nguyen & Thanh Pham"
+  publication_details: "LNCS 17320 · pp. 380–395 · 2027 · ISBN 9789819286058 · ISSN 0302-9743 · First Online: 30 November 2026"
   title: "ACaaS: Privacy-Preserving Access Control as a Service for Healthcare on the Cloud-Edge Continuum"
   venue:
     name: "ICSOC 2026 (Main Track, CORE Rank A, Acceptance Rate: 64/240, 27%)"
@@ -805,17 +963,25 @@
     - type: "artifact"
       url: "https://github.com/SonHaXuan/ACaaS"
       icon: "💻"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-8606-5_27"
+      icon: "🔗"
   abstract: "Enforcing consistent, privacy-aware access control across the healthcare cloud-edge continuum&mdash;a core service-composition challenge&mdash;is unresolved: centralized enforcement suffers WAN latency and outage fragility, while replicating full authorization engines at every edge exceeds device capabilities and offers no evidence that replicas agree.<br><br>We propose <strong>ACaaS</strong>, an Access Control as a Service architecture that decomposes the XACML roles into microservices with typed, partition-tolerant RPC contracts, deploys a lightweight Policy Decision Point at the edge, minimizes records before they leave the device (pseudonymization, k-anonymity, role-driven redaction), and uses a permissioned ledger as a synchronization substrate &mdash; not merely an audit log &mdash; so that every edge provably enforces the policy version committed by cloud administrators.<br><br>Five HIPAA/GDPR-derived security goals are discharged semi-formally (a substitution-resistance lemma, five theorems, a knapsack-optimality placement argument, and a closed-form reconciliation bound) and validated by twelve experiments, including an executable conformance suite mechanizing all theorems, a re-identification attack within one percentage point of the analytic 1/k bound, an ablation in which only the ledger detects tampered policy pushes, Byzantine fault injection, and a three-site partition/soak emulation sustaining 100% local availability with zero audit-log loss across 37 WAN partitions.<br><br><strong>Keywords:</strong> Access Control, Cloud-Edge Continuum, Blockchain, Privacy, Microservices, Healthcare"
   bibtex: |
     @inproceedings{haxuan2026acaas,
       author    = {Ha Xuan, Son and Tran-Truong, Phat T. and Le, Xuan-Bach and Nguyen, Minh B. and Pham, Thanh},
       title     = {ACaaS: Privacy-Preserving Access Control as a Service for Healthcare on the Cloud-Edge Continuum},
       booktitle = {Proceedings of the 24th International Conference on Service-Oriented Computing (ICSOC 2026)},
-      year      = {2026},
+      year      = {2027},
       series    = {Lecture Notes in Computer Science},
       publisher = {Springer},
       address   = {Lodz, Poland},
-      note      = {Artifact: \url{https://github.com/SonHaXuan/ACaaS}}
+      note      = {Artifact: \url{https://github.com/SonHaXuan/ACaaS}},
+      doi       = {10.1007/978-981-92-8606-5_27},
+      pages     = {380--395},
+      volume    = {17320},
+      isbn      = {9789819286058},
+      issn      = {0302-9743},
     }
 
 - id: "29"
@@ -855,9 +1021,10 @@
 
 - id: "28"
   pillar: "agents"
-  status: "To appear"
+  status: "Published"
   number: "[28]"
   authors: "With Phat T. Tran-Truong & Son Ha Xuan"
+  publication_details: "pp. 25027–25045 · 2026"
   title: "When Audit Quality Fails to Predict Downstream Utility: Synthetic-Data Selection for Low-Resource Classification"
   venue:
     name: "EMNLP 2026 (Findings Track, CORE Rank A*)"
@@ -881,6 +1048,9 @@
     - type: "poster"
       url: "/slides/EMNLP2026_poster.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.18653/2026.findings-emnlp.1184"
+      icon: "🔗"
   abstract: "Quality-aware synthetic-data selection assumes that examples rated highly by an LLM judge will help downstream learning. We test this assumption in a controlled replay across two low-resource African-language classification tasks, four languages, and seven selectors. Six selectors retain 64 examples per task-language cell. <strong>CoSDA-V2</strong> yields the highest judged label correctness (0.904 versus 0.767 for naive) and the lowest measured shortcut score, but AlpaGasus leads CoSDA-V2 on downstream Macro-F1 in both the main replay (0.202 versus 0.163) and the three-seed refit (0.193 versus 0.157).<br><br>Adding the audit&rsquo;s strict gate to AlpaGasus reduces Macro-F1 by 0.029, driven by one cell where only 31 of 64 candidates survive. Because the gate changes pool composition and training-set size, this comparison measures their joint effect. LESS also falls below naive when unconstrained top-k collapses label balance, but recovers with quotas. At this budget, retention constraints account for more of the observed differences than a consistent ranking advantage. In this replay, audit scores do not reliably predict downstream utility. We therefore recommend reporting both metrics for the same retained sets.<br><br><strong>Keywords:</strong> Synthetic data selection, Data-centric NLP, Counterfactual audit, Low-resource NLP"
   bibtex: |
     @inproceedings{le2026audit,
@@ -888,7 +1058,9 @@
       title     = {When Audit Quality Fails to Predict Downstream Utility: Synthetic-Data Selection for Low-Resource Classification},
       booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
       year      = {2026},
-      address   = {Budapest, Hungary}
+      address   = {Budapest, Hungary},
+      doi       = {10.18653/2026.findings-emnlp.1184},
+      pages     = {25027--25045},
     }
 
 - id: "27"
@@ -966,9 +1138,10 @@
 
 - id: "25"
   pillar: "agents"
-  status: "To appear"
+  status: "Published"
   number: "[25]"
   authors: "With Phat T. Tran-Truong & Son Ha Xuan"
+  publication_details: "pp. 4707–4718 · 2026 · ISBN 979-8-4007-2539-5"
   title: "GraphMemShield: Auditing Cross-Session Leakage in Graph Memories"
   venue:
     name: "CIKM 2026 (Full Research Track, CORE Rank A, Acceptance Rate: 597/2216, 27%)"
@@ -992,6 +1165,9 @@
     - type: "poster"
       url: "/slides/CIKM2026_poster.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3799682.3840995"
+      icon: "🔗"
   abstract: "Graph-backed assistants increasingly write user utterances into a provenance-tagged knowledge-graph memory and later retrieve k-hop neighborhoods to ground responses. Because the retrieval surface is multi-user and append-only, an edge written by one session can enter the context of another. This boundary is neither model memorization nor document-RAG leakage; it is a retrieval-control problem that existing benchmarks do not isolate.<br><br>We introduce <strong>GraphMemShield</strong>, a benchmark and audit suite for cross-session leakage in dynamic KG memories, packaging a JSONL trace schema, gray- and black-box leakage probes, a response-leakage scorer, and four policy baselines: global retrieval, owner-only isolation, label filtering, and bounded provenance-aware sharing.<br><br>Two structural results frame the suite. First, we prove that any policy with cross-session QA accuracy <em>a</em> must expose at least &lceil;<em>a</em>N<sub>cs</sub>/&rho;&rceil; victim-owned determining edges; a retrieval-time budget guard attains this bound to within 1.06&times; on a structured workload (the enterprise bank). Second, we apply the standard private-selection lower bound to show that post-retrieval answer-level &epsilon;-DP cannot match the deterministic guard&rsquo;s utility in the small-margin regime our graph-memory workloads exhibit empirically: our DP-GraphQA mechanism lands at 0.15&ndash;0.18 accuracy at usable &epsilon; on these workloads because measured margins are only 0.54&ndash;1.24. The operational rule is therefore to bound exposure before unsafe cross-session edges enter the context, and add post-retrieval DP only when the application can pay the margin cost.<br><br><strong>Keywords:</strong> Knowledge-graph memory, Cross-session leakage, Provenance, Graph-augmented retrieval, Privacy auditing, Session linkage, Bounded sharing"
   bibtex: |
     @inproceedings{trantruong2026graphmemshield,
@@ -1001,7 +1177,10 @@
       year      = {2026},
       location  = {Rome, Italy},
       publisher = {Association for Computing Machinery},
-      address   = {New York, NY, USA}
+      address   = {New York, NY, USA},
+      doi       = {10.1145/3799682.3840995},
+      pages     = {4707--4718},
+      isbn      = {979-8-4007-2539-5},
     }
 
 - id: "24"
@@ -1123,9 +1302,10 @@
 
 - id: "21"
   pillar: "verified"
-  status: "To appear"
+  status: "Published"
   number: "[21]"
   authors: "With Phat T. Tran-Truong"
+  publication_details: "pp. 4606–4610 · 2026 · ISBN 979-8-4007-2882-2"
   title: "Distributional Program Analysis: Treating Large Language Models as Program Samplers"
   venue:
     name: "ASE 2026 (NIER Track, CORE Rank A*, Acceptance Rate: 23/89, 25%)"
@@ -1146,6 +1326,9 @@
     - type: "artifact"
       url: "https://doi.org/10.5281/zenodo.21863484"
       icon: "📦"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3832783.3834555"
+      icon: "🔗"
   abstract: "A specification under-determines a program: prompted with one, a large language model (LLM) induces a distribution over candidate programs that respond to it in different ways. Pipelines that generate one program and analyze it discard the key artifact of that distribution: variation across samples.<br><br>We propose <strong>distributional program analysis (DPA)</strong>: analyze many LLM samples for the same task and aggregate analyzer outputs as cross-sample evidence about candidate program properties. The central statistic is an invariant's survival rate, the fraction of samples in which the analyzer infers it. Under stated sampling and analyzer assumptions, high-survival invariants mark properties on which independently sampled programs agree; fragile ones may indicate decoding noise, underspecification, or analyzer blind spots. Agreement is not correctness, and we are explicit about when the two come apart.<br><br>We define survival, release a prototype, and report a HumanEval+ pilot in which high-survival invariants match reference-solution invariants in roughly four of five cases; filtering by survival also improves pass@1 at the same 20-sample budget. Variation is an analysis signal, not noise to hide.<br><br><strong>Keywords:</strong> Program analysis, Large language models, Likely invariants, Invariant inference, Uncertainty estimation, Code generation"
   bibtex: |
     @inproceedings{trantruong2026dpa,
@@ -1158,14 +1341,16 @@
       address   = {New York, NY, USA},
       numpages  = {5},
       isbn      = {979-8-4007-2882-2},
-      doi       = {10.1145/3832783.3834555}
+      doi       = {10.1145/3832783.3834555},
+      pages     = {4606--4610},
     }
 
 - id: "20"
   pillar: "agents"
-  status: "To appear"
+  status: "Published"
   number: "[20]"
   authors: "With Thi-Hong-Cuc Le & Hoang-Quoc-Bao Hua"
+  publication_details: "pp. 1132–1143 · 2026 · ISBN 979-8-4007-2882-2"
   title: "GraphLedger: Repository-Level Vulnerability Detection via Graph-Based Compression and Assumption Validation"
   venue:
     name: "ASE 2026 (Research Track, CORE Rank A*, Acceptance Rate: 115/1236)"
@@ -1195,6 +1380,9 @@
     - type: "poster"
       url: "/slides/ASE2026_poster.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3832783.3834420"
+      icon: "🔗"
   abstract: "Repository-level vulnerability detection requires reasoning across files, procedures, and long-range dependency chains. This is difficult for both dominant families of methods: static analysis often overapproximates and produces many false positives, while LLM-based approaches struggle with large repository context and may generate plausible but unsupported claims.<br><br>We present GraphLedger, a framework that combines Adaptive Assumption-Corroborating Compression (AACC) with an Assumption Ledger for structured hypothesis verification. AACC reduces repository context while preserving vulnerability-relevant dependency structure. The LLM then proposes explicit vulnerability hypotheses over the compressed context, and the ledger validates their assumptions against repository evidence, producing Verified, Rejected, or Inconclusive outcomes. This makes repository-scale reasoning more auditable and less prone to unsupported conclusions.<br><br>GraphLedger targets taint-style, source-sink vulnerability hypotheses with bounded inter-procedural evidence, rather than arbitrary vulnerability classes. We conduct a controlled cross-method evaluation on CWE-Bench-Java and a complementary within-system component analysis on CVEfixes. On CWE-Bench-Java, AACC achieves 0.71 token reduction while retaining 0.90 of dependency edges and 0.88 of taint paths. On a documented, repository-disjoint 100-repository CWE-Bench-Java evaluation partition, GraphLedger achieves 0.77 precision, 0.76 recall, and 0.76 F1, and reduces false discovery rate from 0.41 to 0.23 relative to VulAgent under a controlled shared-backend evaluation. These results show that combining structure-aware compression with assumption validation improves the reliability and transparency of repository-level vulnerability detection."
   bibtex: |
     @inproceedings{le2026graphledger,
@@ -1204,13 +1392,17 @@
       year      = {2026},
       address   = {Munich, Germany},
       publisher = {Association for Computing Machinery},
-      doi       = {10.1145/3832783.3834420}
+      doi       = {10.1145/3832783.3834420},
+      pages     = {1132--1143},
+      isbn      = {979-8-4007-2882-2},
     }
 
 - id: "19"
   pillar: "applied"
   number: "[19]"
   authors: "With Dung-Cam Quang & Tho Quan"
+  status: "Published"
+  publication_details: "Vol. 16(1) · pp. 79–85 · 2026 · ISSN 2180-4370"
   title: "Towards Resource-Constrained Event Extraction: A Knowledge-Augmented Framework for Overcoming Challenges in Vietnamese NLP"
   venue:
     name: "International Journal of Innovative Computing (IJIC), 16(1), pp. 79-85"
@@ -1234,18 +1426,20 @@
       author  = {Quang, Dung-Cam and Le, Xuan-Bach and Quan, Tho},
       title   = {Towards Resource-Constrained Event Extraction: A Knowledge-Augmented Framework for Overcoming Challenges in Vietnamese NLP},
       journal = {International Journal of Innovative Computing (IJIC)},
-      volume  = {16},
-      number  = {1},
-      pages   = {79--85},
-      year    = {2026},
-      doi     = {10.11113/ijic.v16n1.676}
+      volume    = {16},
+      number    = {1},
+      pages     = {79--85},
+      year      = {2026},
+      doi       = {10.11113/ijic.v16n1.676},
+      issn      = {2180-4370},
     }
 
 - id: "18"
   pillar: "applied"
-  status: "To appear"
+  status: "Published"
   number: "[18]"
   authors: "With Hieu Le, Surya Hanjaya & Trang Hoang"
+  publication_details: "FAIA 430 · pp. 65–77 · 2026 · ISBN 9781643686837 · ISSN 0922-6389"
   title: "Examination Room Usage Optimization Via Greedy and Exact Methods: A Vietnamese University Case Study"
   venue:
     name: "SOMET 2026"
@@ -1269,6 +1463,9 @@
     - type: "code"
       url: "https://github.com/hieukendu/ILP"
       icon: "💻"
+    - type: "doi"
+      url: "https://doi.org/10.3233/faia260725"
+      icon: "🔗"
   abstract: "Running the exams of universities incurs significant expenses mainly because many rooms must be opened to conduct the exam at each session. Indeed, due to conservative policies and some other constraints associated with specific courses, many rooms often are not used efficiently.<br><br>In contrast to previous studies on examination timetabling, which focus on joint optimization of time slots and room allocation, the current paper is dedicated to the post-examination timetabling problem of efficient room utilization. Specifically, we examine how one can minimize the number of rooms necessary for conducting the fixed examination sessions with consideration of some constraints like room capacities, campus limitations, and separation rules for courses.<br><br>There are two different cases to be examined: (i) optimizing existing allocations through post-processing and (ii) allocating rooms for the exam sessions anew. We suggest a quick greedy algorithm based on a best-fit decreasing approach combined with the use of an ILP formulation to obtain optimal solutions for small-to-moderate instances.<br><br>Numerical experiments performed on a real-world dataset from Ho Chi Minh City University of Technology (HCMUT), a multi-campus public university in Vietnam, show promising results, including substantial room savings and a clear scalability–optimality trade-off.<br><br><strong>Keywords:</strong> examination timetabling, room allocation, integer linear programming, greedy heuristic, room utilization optimization"
   bibtex: |
     @inproceedings{le2026examroom,
@@ -1278,7 +1475,12 @@
       series    = {Frontiers in Artificial Intelligence and Applications},
       publisher = {IOS Press},
       year      = {2026},
-      address   = {Kuala Lumpur, Malaysia}
+      address   = {Kuala Lumpur, Malaysia},
+      doi       = {10.3233/faia260725},
+      pages     = {65--77},
+      volume    = {430},
+      isbn      = {9781643686837},
+      issn      = {0922-6389},
     }
 
 - id: "17"
@@ -1320,6 +1522,8 @@
   pillar: "applied"
   number: "[16]"
   authors: "With Huu-Thanh Phan & Tho Quan"
+  status: "Published"
+  publication_details: "LNCS 16756 · pp. 328–346 · 2027 · ISBN 9789819224968 · ISSN 0302-9743 · First Online: 09 July 2026"
   title: "Uncertainty-Aware Forecasting and Inventory Optimization for ATM Cash Management in Vietnam"
   award: "Won Outstanding Student Paper Award"
   award_image: "/publication/FLINS-award.jpg"
@@ -1342,6 +1546,9 @@
     - type: "slides"
       url: "/slides/FLINS2026_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-2497-5_19"
+      icon: "🔗"
   abstract: "ATM networks remain essential cash-distribution infrastructure in cash-intensive economies such as Vietnam, where replenishment decisions must balance idle capital against stockout risk.<br><br>We evaluate a forecast-then-optimize framework that combines probabilistic forecasting models with a periodic-review base-stock policy using daily withdrawal data from 84 ATMs over 3.7 years. Across 30 forecasting configurations, global neural quantile models substantially outperform classical baselines in downstream inventory performance.<br><br>The results show that forecast accuracy alone is not a reliable proxy for business impact: models with similar prediction error can yield markedly different replenishment costs. The study also highlights ATM-level heterogeneity and supports a monitoring-based deployment strategy that adapts model assignments according to realized cost while maintaining high service levels."
   bibtex: |
     @inproceedings{phan2026atm,
@@ -1351,16 +1558,20 @@
       series    = {Lecture Notes in Computer Science},
       pages     = {328--346},
       publisher = {Springer},
-      isbn      = {978-981-92-2497-5},
-      year      = {2026},
+      isbn      = {9789819224968},
+      year      = {2027},
       address   = {Sydney, Australia},
-      doi       = {10.1007/978-981-92-2497-5_19}
+      doi       = {10.1007/978-981-92-2497-5_19},
+      volume    = {16756},
+      issn      = {0302-9743},
     }
 
 - id: "15"
   pillar: "applied"
   number: "[15]"
   authors: "With Dung-Cam Quang, Vinh Q. Vo & Tho Quan"
+  status: "Published"
+  publication_details: "LNCS 16614 · pp. 63–76 · 2027 · ISBN 9789819228843 · ISSN 0302-9743 · First Online: 16 July 2026"
   title: "The Paradigm Shift in Event Extraction: An In-Depth Overview with Large Language Models"
   venue:
     name: "IEA/AIE 2026"
@@ -1378,6 +1589,9 @@
     - type: "paper"
       url: "/publication/IEA2026d.pdf"
       icon: "📄"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-2885-0_6"
+      icon: "🔗"
   abstract: "Large language models (LLMs) have substantially advanced event extraction, a long-standing information extraction task that has evolved from rule-based and classical machine learning systems to modern deep learning approaches.<br><br>This survey provides an up-to-date overview of LLM-based event extraction methods, organizing them around two main strategies: using LLMs for data augmentation and using prompting or fine-tuning to address the task directly.<br><br>In contrast to prior surveys, the paper also places special emphasis on datasets, covering resources across multiple languages including English, Chinese, and Vietnamese, with attention to domain-specific settings and annotation scope.<br><br>The paper concludes with a critical analysis of current challenges and outlines promising future directions for advancing event extraction with LLMs."
   bibtex: |
     @inproceedings{quang2026eventextractionllm,
@@ -1387,16 +1601,20 @@
       series    = {Lecture Notes in Computer Science},
       pages     = {63--76},
       publisher = {Springer},
-      isbn      = {978-981-92-2885-0},
-      year      = {2026},
+      isbn      = {9789819228843},
+      year      = {2027},
       address   = {Kuala Lumpur, Malaysia},
-      doi       = {10.1007/978-981-92-2885-0_6}
+      doi       = {10.1007/978-981-92-2885-0_6},
+      volume    = {16614},
+      issn      = {0302-9743},
     }
 
 - id: "14"
   pillar: "agents"
   number: "[14]"
   authors: "With Hoang-Quoc-Bao Hua"
+  status: "Published"
+  publication_details: "LNCS 16614 · pp. 101–115 · 2027 · ISBN 9789819228843 · ISSN 0302-9743 · First Online: 16 July 2026"
   title: "Emerging Trends and Challenges Toward LLM Agents in Static Analysis"
   award: "Nominated for Best Paper Award"
   venue:
@@ -1418,6 +1636,9 @@
     - type: "slides"
       url: "/slides/IEA2026c_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-2885-0_9"
+      icon: "🔗"
   abstract: "Static analysis remains crucial for ensuring software reliability and security, yet it frequently struggles with false positives, rigid rule sets, and an inability to reason about semantic context.<br><br>LLM-based agents show promise as a complement to traditional approaches by bringing autonomous reasoning and verification capabilities to the analysis pipeline. This paper introduces a taxonomy that organizes these agents along four key dimensions: architecture, integration patterns, grounding mechanisms, and application domains.<br><br>Our framework captures how agents are structured, where they intervene in existing workflows, how they validate their outputs, and which tasks they address - from defect detection and code maintenance to security auditing. We examine current evaluation practices and surface major limitations around reliability and scalability.<br><br>The paper concludes by distilling lessons from recent work, highlighting open research challenges, and identifying promising directions for future investigation."
   bibtex: |
     @inproceedings{hua2026llmstaticanalysis,
@@ -1427,16 +1648,20 @@
       series    = {Lecture Notes in Computer Science},
       pages     = {101--115},
       publisher = {Springer},
-      isbn      = {978-981-92-2885-0},
-      year      = {2026},
+      isbn      = {9789819228843},
+      year      = {2027},
       address   = {Kuala Lumpur, Malaysia},
-      doi       = {10.1007/978-981-92-2885-0_9}
+      doi       = {10.1007/978-981-92-2885-0_9},
+      volume    = {16614},
+      issn      = {0302-9743},
     }
 
 - id: "13"
   pillar: "agents"
   number: "[13]"
   authors: "With Thi-Hong-Cuc Le"
+  status: "Published"
+  publication_details: "LNCS 16615 · pp. 88–105 · 2027 · ISBN 9789819228904 · ISSN 0302-9743 · First Online: 15 July 2026"
   title: "From Black-Box to Glass-Box: Explainable AI for Applied Intelligent Software Systems Across the Software Development Life Cycle"
   award: "Won Best Paper Award"
   award_image: "/publication/IEA-award.jpg"
@@ -1459,6 +1684,9 @@
     - type: "slides"
       url: "/slides/IEA2026a_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-2891-1_8"
+      icon: "🔗"
   abstract: "Artificial intelligence (AI), particularly large language models (LLMs), is increasingly embedded across the Software Development Life Cycle (SDLC), yet the opacity of these systems limits trust, verification, and certification in software engineering (SE), especially in safety- and regulation-critical domains.<br><br>This paper presents a systematic mapping study (SMS) of explainable AI (XAI) in SE, spanning classical machine learning, deep learning, and LLM-based tools across all SDLC phases. Using an SDLC- and persona-aware taxonomy, we synthesize evidence on explanation techniques, evaluation practices, and deployment contexts.<br><br>Our analysis reveals a pronounced imbalance: XAI research focuses on implementation and testing, while requirements, design, maintenance, and operations remain underexplored. Faithfulness validation and human-centred evaluation are limited, and LLM-based explanations introduce additional risks related to over-trust and pipeline opacity.<br><br>We conclude with a research agenda centered on faithfulness-by-design, persona-aware explanations, and certification-ready XAI pipelines, outlining a path from black-box to glass-box SE in high-stakes intelligent systems."
   bibtex: |
     @inproceedings{le2026glassbox,
@@ -1468,16 +1696,20 @@
       series    = {Lecture Notes in Computer Science},
       pages     = {88--105},
       publisher = {Springer},
-      isbn      = {978-981-92-2891-1},
-      year      = {2026},
+      isbn      = {9789819228904},
+      year      = {2027},
       address   = {Kuala Lumpur, Malaysia},
-      doi       = {10.1007/978-981-92-2891-1_8}
+      doi       = {10.1007/978-981-92-2891-1_8},
+      volume    = {16615},
+      issn      = {0302-9743},
     }
 
 - id: "12"
   pillar: "autonomy"
   number: "[12]"
   authors: "With Thanh-Hai Tran"
+  status: "Published"
+  publication_details: "LNCS 16616 · pp. 105–119 · 2027 · ISBN 9789819228874 · ISSN 0302-9743 · First Online: 19 July 2026"
   title: "Industrial Visual Anomaly Detection in Robotics: Methods, Datasets, and Deployable System Architectures"
   venue:
     name: "IEA/AIE 2026"
@@ -1498,6 +1730,9 @@
     - type: "slides"
       url: "/slides/IEA2026b_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-2888-1_9"
+      icon: "🔗"
   abstract: "As collaborative robots (cobots) are increasingly integrated into unstructured environments, intelligent safety systems capable of detecting hazards without relying on extensive labeled data become necessary. This survey reviews deep learning methods for Industrial Visual Anomaly Detection (IVAD), emphasizing their role in robotic safety monitoring.<br><br>Unlike static quality inspection, robotic IVAD must function in real time, handle dynamic scenes, and detect open-set anomalies. Existing approaches are categorized into reconstruction-based, embedding-based, and vision-language model (VLM) paradigms. Relevant benchmarks and robotics-specific datasets are examined, highlighting challenges such as motion, viewpoint shifts, and multimodal sensing.<br><br>Strong benchmark scores do not carry over to robotic deployments, where dynamic scenes, latency limits, and semantic risks apply. This survey treats IVAD as a safety-critical system component, one that requires edge efficiency, low latency, and integration with middleware such as ROS2. The survey closes by mapping open problems and practical design directions for practitioners."
   bibtex: |
     @inproceedings{tran2026ivad,
@@ -1507,16 +1742,20 @@
       series    = {Lecture Notes in Computer Science},
       pages     = {105--119},
       publisher = {Springer},
-      isbn      = {978-981-92-2888-1},
-      year      = {2026},
+      isbn      = {9789819228874},
+      year      = {2027},
       address   = {Kuala Lumpur, Malaysia},
-      doi       = {10.1007/978-981-92-2888-1_9}
+      doi       = {10.1007/978-981-92-2888-1_9},
+      volume    = {16616},
+      issn      = {0302-9743},
     }
 
 - id: "11"
   pillar: "applied"
   number: "[11]"
   authors: "With Phong Chung, Kha Le-Minh & Tho Quan"
+  status: "Published"
+  publication_details: "CCIS 2965 · pp. 32–46 · 2026 · ISBN 9789819202621 · ISSN 1865-0929"
   title: "VSLIM: A Vietnamese Explicit Slot-Intent Mapping for Joint Multi-Intent Detection and Slot Filling"
   venue:
     name: "ACIIDS 2026"
@@ -1537,6 +1776,9 @@
     - type: "poster"
       url: "/slides/ACIIDS2026b_poster.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-0263-8_3"
+      icon: "🔗"
   abstract: "Multi-intent detection and slot filling are fundamental tasks of natural language understanding in task-oriented dialog systems. Early approaches treated them as separate tasks, which undermines the direct connection between intents and their associated slots. This limitation becomes more pronounced when multiple intents are expressed within a single utterance.<br><br>In the Vietnamese language landscape, research on this topic remains limited, largely due to its low-resource status. To address this gap, we introduce <strong>VSLIM</strong>, a joint model designed for multi-intent detection and slot filling in Vietnamese. Inspired by the SLIM framework, VSLIM builds on its foundation with a biaffine classifier that more directly captures the relationship between intents and slots. This design allows the model to better understand and represent the dependencies across sequence labels in multi-intent settings.<br><br>Experiments on the Vietnamese <strong>PhoATIS</strong> dataset and our newly introduced <strong>VPED</strong> corpus show that VSLIM outperforms strong NLU baselines, highlighting its potential for improving Vietnamese task-oriented dialog systems. Code & Data: <a href='https://github.com/dongphong543/VSLIM' target='_blank' style='color: var(--accent);'>https://github.com/dongphong543/VSLIM</a><br><br><strong>Keywords:</strong> Multi-intent detection, Slot filling, Vietnamese language understanding, Joint learning, Explicit mapping"
   bibtex: |
     @inproceedings{le2026vslim,
@@ -1546,16 +1788,20 @@
       series    = {Communications in Computer and Information Science},
       pages     = {32--46},
       publisher = {Springer},
-      isbn      = {978-981-92-0263-8},
+      isbn      = {9789819202621},
       year      = {2026},
       address   = {Kaohsiung, Taiwan},
-      doi       = {10.1007/978-981-92-0263-8_3}
+      doi       = {10.1007/978-981-92-0263-8_3},
+      volume    = {2965},
+      issn      = {1865-0929},
     }
-    
+
 - id: "10"
   pillar: "agents"
   number: "[10]"
   authors: "With Khoa Phan & Tho Quan"
+  status: "Published"
+  publication_details: "LNCS 16530 · pp. 235–250 · 2026 · ISBN 9789819200702 · ISSN 0302-9743"
   title: "SBV-LawGraph: A Hybrid RAG Approach Integrating Knowledge Graph for the State Bank of Vietnam Legal Documents"
   venue:
     name: "ACIIDS 2026 (Oral)"
@@ -1576,6 +1822,9 @@
     - type: "slides"
       url: "/slides/ACIIDS2026a_slides.pptx"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-981-92-0071-9_16"
+      icon: "🔗"
   abstract: "While Retrieval-Augmented Generation (RAG) pipelines often demonstrate strong performance in general settings, they struggle with legal texts, where interpreting structure and relationships between laws is crucial. To address this, we introduce <strong>SBV-LawGraph</strong> – a dual-retrieval framework designed specifically for Vietnamese legal documents.<br><br>It combines semantic retrieval with graph-based reasoning by integrating two modules: a <strong>Legal Retrieval</strong> module using sparse–dense reranking for textual accuracy, and a <strong>Relationship Retrieval</strong> module that traverses a curated Legal Knowledge Graph to capture links such as amendments, citations, and definitions.<br><br>This design enables SBV-LawGraph to generate responses that are not only relevant but also structurally grounded, addressing limitations of standard RAG systems. Evaluations on the <strong>ALQAC2025</strong> and <strong>SBV Legal Questions</strong> datasets show it consistently outperforms strong baselines, highlighting its effectiveness for precise and explainable legal QA.<br><br><strong>Keywords:</strong> Retrieval-Augmented Generation, Knowledge Graph, Natural Language Processing, Question-Answering Systems"
   bibtex: |
     @inproceedings{le2026sbvlawgraph,
@@ -1585,16 +1834,20 @@
       series    = {Lecture Notes in Computer Science},
       pages     = {235--250},
       publisher = {Springer},
-      isbn      = {978-981-92-0071-9},
+      isbn      = {9789819200702},
       year      = {2026},
       address   = {Kaohsiung, Taiwan},
-      doi       = {10.1007/978-981-92-0071-9_16}
+      doi       = {10.1007/978-981-92-0071-9_16},
+      volume    = {16530},
+      issn      = {0302-9743},
     }
-    
+
 - id: "9"
   pillar: "autonomy"
   number: "[9]"
   authors: "With Dominik, Leon, Alexander & Luke Ong"
+  status: "Published"
+  publication_details: "Vol. 37 · pp. 117109–117132 · 2024 · ISBN 9798331314385"
   title: "Reinforcement Learning with LTL and Omega-Regular Objectives via Optimality-Preserving Translation to Average Rewards"
   venue:
     name: "NeurIPS 2024 (CORE Rank A*)"
@@ -1615,6 +1868,9 @@
     - type: "poster"
       url: "/slides/irl24-poster.png"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.52202/079017-3718"
+      icon: "🔗"
   abstract: "Linear Temporal Logic (LTL) and, more generally, ω-regular objectives are alternatives to traditional discount-sum and average-reward objectives in reinforcement learning (RL), offering improved comprehensibility and explainability.<br><br>In this work, we study the relationship between these objectives. Our main result shows that each RL problem with ω-regular objectives can be reduced to a limit-average reward problem in an optimality-preserving manner via finite-memory reward machines.<br><br>Furthermore, we demonstrate the efficacy of this approach by showing that optimal policies for limit-average problems can be found asymptotically by solving a sequence of discount-sum problems approximately. Consequently, we resolve an open problem: optimal policies for LTL and ω-regular objectives can be learned asymptotically."
   bibtex: |
     @inproceedings{le2024ltlrl,
@@ -1625,14 +1881,16 @@
       pages     = {117109--117132},
       publisher = {Neural Information Processing Systems Foundation},
       year      = {2024},
-      doi       = {10.52202/079017-3718}
+      doi       = {10.52202/079017-3718},
+      isbn      = {9798331314385},
     }
-
 
 - id: "8"
   pillar: "quantum"
   number: "[8]"
   authors: "With Shang-Wei Lin, Sun Jun & David Sanan"
+  status: "Published"
+  publication_details: "Vol. 6(POPL) · Article 36 · pp. 1–27 · 2022 · ISSN 2475-1421"
   title: "A Quantum Interpretation of Separating Conjunction for Local Reasoning of Quantum Programs Based on Separation Logic"
   venue:
     name: "POPL 2022 (CORE Rank A*)"
@@ -1653,22 +1911,31 @@
     - type: "slides"
       url: "/slides/POPL2022_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3498697"
+      icon: "🔗"
   abstract: "Quantum programs are not only complicated to design but also challenging to verify, as quantum states can have exponential size and require sophisticated mathematics to encode and manipulate. To address the state-space explosion problem in quantum reasoning, we propose a Hoare-style inference framework that supports local reasoning for quantum programs.<br><br>By providing a quantum interpretation of the separating conjunction, we integrate separation logic into our framework and enable local reasoning via a quantum frame rule analogous to the classical frame rule.<br><br>For evaluation, we apply our framework to verify representative quantum programs, including Deutsch–Jozsa's algorithm and Grover's algorithm."
   bibtex: |
-    @inproceedings{le2022quantumsep,
+    @article{le2022quantumsep,
       author    = {Le, Xuan-Bach and Lin, Shang-Wei and Sun, Jun and Sanan, David},
       title     = {A Quantum Interpretation of Separating Conjunction for Local Reasoning of Quantum Programs Based on Separation Logic},
-      booktitle = {Proceedings of the ACM SIGPLAN Symposium on Principles of Programming Languages (POPL 2022)},
       pages     = {1--27},
       publisher = {Association for Computing Machinery},
       year      = {2022},
-      doi       = {10.1145/3498697}
+      doi       = {10.1145/3498697},
+      volume    = {6},
+      number    = {POPL},
+      issn      = {2475-1421},
+      articleno = {36},
+      journal   = {Proceedings of the ACM on Programming Languages},
     }
-    
+
 - id: "7"
   pillar: "verified"
   number: "[7]"
   authors: "With David Sanan, Sun Jun & Shang-Wei Lin"
+  status: "Published"
+  publication_details: "pp. 43–52 · 2020 · ISBN 978-1-7281-8558-3"
   title: "Automatic Verification of Multi-threaded Programs by Inference of Rely-Guarantee Specifications"
   venue:
     name: "ICECCS 2020 (CORE Rank A)"
@@ -1689,6 +1956,9 @@
     - type: "slides"
       url: "/slides/ICECCS2021_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1109/iceccs51672.2020.00013"
+      icon: "🔗"
   abstract: "Rely-Guarantee is a comprehensive technique that supports compositional reasoning for concurrent programs. However, specifying the <em>Rely</em> condition—environment interference—and the <em>Guarantee</em> condition—local transformation of thread state—remains challenging, making their construction a major bottleneck in automation.<br><br>To address this problem, we propose a verification framework that constructs correctness proofs for concurrent programs by automatically inferring suitable Rely-Guarantee conditions. Our framework first builds a Hoare-style sequential proof for each thread, and then applies abstraction refinement to lift these proofs into concurrent ones with appropriate Rely-Guarantee relations.<br><br>Experimental results demonstrate that our approach efficiently proves the correctness of multi-threaded programs.<br><br><strong>Keywords:</strong> Rely-Guarantee, Concurrency, CEGAR"
   bibtex: |
     @inproceedings{le2020relyguarantee,
@@ -1698,13 +1968,16 @@
       pages     = {43--52},
       publisher = {IEEE},
       year      = {2020},
-      doi       = {10.1109/ICECCS51672.2020.00013}
+      doi       = {10.1109/iceccs51672.2020.00013},
+      isbn      = {978-1-7281-8558-3},
     }
-    
+
 - id: "6"
   pillar: "verified"
   number: "[6]"
   authors: "With Pablo Barceló, Chih-Duo Hong, Anthony W. Lin & Reino Niskanen (alphabetical)"
+  status: "Published"
+  publication_details: "LIPIcs 132 · pp. 103:1–103:14 · 2019 · ISBN 978-3-95977-109-2 · ISSN 1868-8969"
   title: "Monadic Decomposability of Regular Relations"
   venue:
     name: "ICALP 2019 (CORE Rank A*)"
@@ -1722,24 +1995,31 @@
     - type: "paper"
       url: "/publication/ICALP2019.pdf"
       icon: "📄"
+    - type: "doi"
+      url: "https://doi.org/10.4230/LIPIcs.ICALP.2019.103"
+      icon: "🔗"
   abstract: "Monadic decomposability — the ability to determine whether a formula in a given logical theory can be decomposed into a Boolean combination of monadic formulas — is a powerful tool for devising decision procedures. In this paper, we revisit a classical decision problem in automata theory: given a regular (synchronized rational) relation, determine whether it is recognizable, i.e., whether it admits a monadic decomposition as a Boolean combination of Cartesian products of regular languages.<br><br>Regular relations are highly expressive and, under suitable encodings, capture relations definable in Presburger Arithmetic. Their expressive power coincides with relations definable in universal automatic structures, equivalently those definable by finite set interpretations in WS1S (Weak Second Order Theory of One Successor).<br><br>While decidability of this problem was known (and exponential time for binary relations), its exact complexity remained open. Our main contribution is to fully settle the complexity of this decision problem by developing new techniques based on infinite Ramsey theory. We show that the problem is <strong>NLOGSPACE-complete</strong> for DFA representations and <strong>PSPACE-complete</strong> for NFA representations of regular relations."
   bibtex: |
     @inproceedings{le2019monadic,
       author    = {Barceló, Pablo and Hong, Chih-Duo and Le, Xuan-Bach and Lin, Anthony W. and Niskanen, Reino},
       title     = {Monadic Decomposability of Regular Relations},
       booktitle = {Proceedings of the 46th International Colloquium on Automata, Languages, and Programming (ICALP 2019)},
-      series    = {LIPIcs},
+      series    = {Leibniz International Proceedings in Informatics},
       volume    = {132},
       pages     = {103:1--103:14},
       publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
       year      = {2019},
-      doi       = {10.4230/LIPIcs.ICALP.2019.103}
+      doi       = {10.4230/LIPIcs.ICALP.2019.103},
+      isbn      = {978-3-95977-109-2},
+      issn      = {1868-8969},
     }
-    
+
 - id: "5"
   pillar: "verified"
   number: "[5]"
   authors: "With Aquinas Hobor & Anthony W. Lin"
+  status: "Published"
+  publication_details: "LNCS 11275 · pp. 89–108 · 2018 · ISBN 9783030027674 · ISSN 0302-9743"
   title: "Complexity Analysis of Tree Share Structure"
   venue:
     name: "APLAS 2018"
@@ -1760,6 +2040,9 @@
     - type: "slides"
       url: "/slides/aplas18_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-3-030-02768-1_5"
+      icon: "🔗"
   abstract: "The tree share structure proposed by Dockins et al. provides an elegant model for tracking disjoint ownership in concurrent separation logic. However, decision procedures for tree shares are difficult to implement due to the lack of a systematic theoretical study.<br><br>We show that the first-order theory of the full Boolean algebra of tree shares (with all tree-share constants) is decidable and has the same complexity as the first-order theory of Countable Atomless Boolean Algebras.<br><br>We further prove that combining this additive structure with a constant-restricted unary multiplicative \"relativization\" operator yields a non-elementary lower bound. We analyze the source of this lower bound and demonstrate that it arises from the interaction between the two theories, by establishing an upper bound for a generalization of the restricted multiplicative theory in isolation."
   bibtex: |
     @inproceedings{le2018treeshare,
@@ -1769,15 +2052,19 @@
       pages     = {89--108},
       publisher = {Springer},
       series    = {Lecture Notes in Computer Science},
-      isbn      = {978-3-030-02768-1},
+      isbn      = {9783030027674},
       year      = {2018},
-      doi       = {10.1007/978-3-030-02768-1_5}
+      doi       = {10.1007/978-3-030-02768-1_5},
+      volume    = {11275},
+      issn      = {0302-9743},
     }
-    
+
 - id: "4"
   pillar: "verified"
   number: "[4]"
   authors: "With Aquinas Hobor"
+  status: "Published"
+  publication_details: "LNCS 10801 · pp. 385–414 · 2018 · ISBN 9783319898834 · ISSN 0302-9743"
   title: "Logical Reasoning for Disjoint Permissions"
   venue:
     name: "ESOP 2018 (CORE Rank A)"
@@ -1801,6 +2088,9 @@
     - type: "tool"
       url: "https://github.com/lexuanbach/share-infer"
       icon: "🔧"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-3-319-89884-1_14"
+      icon: "🔗"
   abstract: "Resource sharing is a fundamental phenomenon in concurrent programming, where multiple threads hold permissions to access a common resource. Verification logics must therefore capture permission ownership and transfer.<br><br>A common approach is to use rational numbers in $(0,1]$ as permissions, where 1 represents full permission and fractional values represent partial ownership. However, rational permissions are not a natural fit for separation logic, as they weaken its essential notion of disjointness.<br><br>We propose a general logical framework that supports permission reasoning in separation logic while preserving disjointness. Our framework enables sophisticated verification tasks such as induction over heap finiteness within the object logic, biabductive inference, and proofs of precision for recursive predicates within the object logic.<br><br>We introduce <strong>scaling separation algebras</strong>, a compositional extension of separation algebras, to model our logic and construct a concrete semantic model. We also developed the <strong>ShareInfer</strong> tool to benchmark our techniques."
   bibtex: |
     @inproceedings{le2018disjoint,
@@ -1810,15 +2100,19 @@
       pages     = {385--414},
       publisher = {Springer},
       series    = {Lecture Notes in Computer Science},
-      isbn      = {978-3-319-89884-1},
+      isbn      = {9783319898834},
       year      = {2018},
-      doi       = {10.1007/978-3-319-89884-1_14}
+      doi       = {10.1007/978-3-319-89884-1_14},
+      volume    = {10801},
+      issn      = {0302-9743},
     }
-    
+
 - id: "3"
   pillar: "verified"
   number: "[3]"
   authors: "With Thanh-Toan Nguyen, Wei-Ngan Chin & Aquinas Hobor"
+  status: "Published"
+  publication_details: "LNCS 10610 · pp. 226–242 · 2017 · ISBN 9783319686899 · ISSN 0302-9743"
   title: "A Certified Decision Procedure for Tree Shares"
   venue:
     name: "ICFEM 2017"
@@ -1842,6 +2136,9 @@
     - type: "tool"
       url: "https://github.com/lexuanbach/certified-permission-procedure"
       icon: "🔧"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-3-319-68690-5_14"
+      icon: "🔗"
   abstract: "We develop a <strong>certified decision procedure</strong> for reasoning about systems of equations over the \"tree share\" fractional permission model of Dockins et al. Fractional permissions provide a principled way to reason about shared ownership of resources, particularly in concurrent programs.<br><br>We formally verified our decision procedure and integrated it into the <strong>HIP/SLEEK</strong> verification system. During integration, we discovered bugs in both the previous uncertified decision procedure and HIP/SLEEK itself.<br><br>Beyond certification, our new procedure improves prior work by correctly handling negative clauses and achieving better performance."
   bibtex: |
     @inproceedings{le2017certified,
@@ -1851,15 +2148,19 @@
       pages     = {226--242},
       publisher = {Springer},
       series    = {Lecture Notes in Computer Science},
-      isbn      = {978-3-319-68690-5},
+      isbn      = {9783319686899},
       year      = {2017},
-      doi       = {10.1007/978-3-319-68690-5_14}
+      doi       = {10.1007/978-3-319-68690-5_14},
+      volume    = {10610},
+      issn      = {0302-9743},
     }
-    
+
 - id: "2"
   pillar: "verified"
   number: "[2]"
   authors: "With Aquinas Hobor & Anthony W. Lin"
+  status: "Published"
+  publication_details: "LIPIcs 65 · pp. 19:1–19:14 · 2016 · ISBN 978-3-95977-027-9 · ISSN 1868-8969"
   title: "Decidability and Complexity of Tree Share Formulas"
   venue:
     name: "FSTTCS 2016"
@@ -1880,25 +2181,31 @@
     - type: "slides"
       url: "/slides/fsttcs16_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.4230/LIPIcs.FSTTCS.2016.19"
+      icon: "🔗"
   abstract: "Fractional share models are used to reason about how multiple actors share ownership of resources. We study the decidability and complexity of reasoning over the <em>tree share</em> model of Dockins et al. using first-order logic and its fragments.<br><br>We identify a connection between the basic Boolean operations on trees — union (t), intersection (u), and complement — and countable atomless Boolean algebras. This connection allows us to establish decidability results with precise complexity bounds for both the full first-order theory and its existential fragment over the tree share model with these operations.<br><br>We further relate the multiplication operation (bowtie) on trees to the theory of word equations, deriving decidability for its existential theory and undecidability for its full first-order theory.<br><br>Finally, we show that the full first-order theory over the model combining Boolean operations with restricted multiplication (./ with constants on the right-hand side) remains decidable via an embedding into tree-automatic structures."
   bibtex: |
     @inproceedings{le2016treeshare,
       author    = {Le, Xuan-Bach and Hobor, Aquinas and Lin, Anthony W.},
       title     = {Decidability and Complexity of Tree Share Formulas},
       booktitle = {36th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science (FSTTCS 2016)},
-      series    = {LIPIcs},
+      series    = {Leibniz International Proceedings in Informatics},
       volume    = {65},
       pages     = {19:1--19:14},
       publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
       isbn      = {978-3-95977-027-9},
       year      = {2016},
-      doi       = {10.4230/LIPIcs.FSTTCS.2016.19}
+      doi       = {10.4230/LIPIcs.FSTTCS.2016.19},
+      issn      = {1868-8969},
     }
-    
+
 - id: "1"
   pillar: "verified"
   number: "[1]"
   authors: "With Cristian Gherghina & Aquinas Hobor"
+  status: "Published"
+  publication_details: "LNCS 7705 · pp. 368–385 · 2012 · ISBN 9783642351815 · ISSN 0302-9743"
   title: "Decision Procedures Over Sophisticated Fractional Permissions"
   venue:
     name: "APLAS 2012"
@@ -1919,6 +2226,9 @@
     - type: "slides"
       url: "/slides/aplas12_slides.pdf"
       icon: "📊"
+    - type: "doi"
+      url: "https://doi.org/10.1007/978-3-642-35182-2_26"
+      icon: "🔗"
   abstract: "Fractional permissions enable sophisticated management of resource access in both sequential and concurrent programs. Entailment checkers for separation logic formulas containing fractional permissions must therefore reason precisely about such permissions.<br><br>We show how entailment checkers for separation logic with fractional permissions can extract equation systems over fractional shares. We develop a set of decision procedures for equations arising from the sophisticated Boolean binary tree fractional permission model of Dockins et al.<br><br>We prove that our procedures are sound and complete and analyze their computational complexity. We describe our implementation, provide performance benchmarks, and detail its integration into the <strong>HIP/SLEEK</strong> verification toolset. Our results are supported by machine-checked proofs in <strong>Coq</strong>."
   bibtex: |
     @inproceedings{le2012fractional,
@@ -1928,11 +2238,13 @@
       pages     = {368--385},
       publisher = {Springer},
       series    = {Lecture Notes in Computer Science},
-      isbn      = {978-3-642-35182-2},
+      isbn      = {9783642351815},
       year      = {2012},
-      doi       = {10.1007/978-3-642-35182-2_26}
-    } 
-    
+      doi       = {10.1007/978-3-642-35182-2_26},
+      volume    = {7705},
+      issn      = {0302-9743},
+    }
+
 - id: "phd"
   pillar: "verified"
   number: "[PhD]"

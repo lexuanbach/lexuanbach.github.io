@@ -20,6 +20,9 @@ terms:
   "Thesis": "Luận văn"
 
   # Publication status and awards
+  "Published": "Đã xuất bản"
+  "DOI": "DOI"
+  "Archive DOI": "DOI kho lưu trữ"
   "To appear": "Sắp xuất bản"
   "Won Outstanding Student Paper Award": "Đạt giải Bài báo sinh viên xuất sắc"
   "Nominated for Best Paper Award": "Được đề cử giải Bài báo xuất sắc nhất"

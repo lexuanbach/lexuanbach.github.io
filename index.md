@@ -702,6 +702,13 @@ h2 {
     border-left: 3px solid var(--p-color);
 }
 
+.pub-metadata {
+    margin-top: 6px;
+    font-size: 0.88em;
+    color: var(--text-light);
+    overflow-wrap: anywhere;
+}
+
 .pub-status {
     display: inline-block;
     background: rgba(52, 152, 219, 0.10);
@@ -898,6 +905,8 @@ function copyBibtex(id) {
     <div class="talk-links">
         {% for link in talk.links %}
         {% assign lt = link.type | capitalize %}
+        {% if link.type == "doi" %}{% assign lt = "DOI" %}{% endif %}
+        {% if link.type == "archive DOI" %}{% assign lt = "Archive DOI" %}{% endif %}
         <a href="{{ link.url }}" class="pub-link" target="_blank">{{ link.icon }} {% include term.html v=lt %}</a>
         {% endfor %}
     </div>
@@ -942,6 +951,9 @@ function copyBibtex(id) {
         <span class="pub-status">{% include term.html v=pub.status %}</span>
         {% endif %}
     </div>
+    {% if pub.publication_details %}
+    <div class="pub-metadata">{{ pub.publication_details | escape }}</div>
+    {% endif %}
     {% if pub.award != "" and pub.award %}
     <div><span class="pub-award">🏆 {% include term.html v=pub.award %}</span></div>
     {% endif %}
@@ -953,6 +965,8 @@ function copyBibtex(id) {
     <div class="publication-links">
         {% for link in pub.links %}
         {% assign lt = link.type | capitalize %}
+        {% if link.type == "doi" %}{% assign lt = "DOI" %}{% endif %}
+        {% if link.type == "archive DOI" %}{% assign lt = "Archive DOI" %}{% endif %}
         <a href="{{ link.url }}" class="pub-link" target="_blank">{{ link.icon }} {% include term.html v=lt %}</a>
         {% endfor %}
         <span class="abstract-toggle" id="toggle-{{ pub.id }}" onclick="toggleAbstract('{{ pub.id }}')">
