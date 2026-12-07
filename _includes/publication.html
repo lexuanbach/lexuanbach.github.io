@@ -1,5 +1,6 @@
 {% assign pub = include.pub %}
 <article class="publication" id="publication-{{ pub.id }}" data-pillar="{{ pub.pillar }}" data-selected="{{ include.selected }}"{% unless include.selected %} hidden{% endunless %} aria-labelledby="title-{{ pub.id }}">
+  <span class="publication-number">{% if include.selected %}[{{ include.number }}]{% endif %}</span>
   <div class="publication-body">
     <h4 class="publication-title" id="title-{{ pub.id }}">{{ pub.title }}</h4>
     {% if pub.authors and pub.authors != '' %}<p class="publication-authors"><span class="t-en">{{ pub.authors }}</span><span class="t-vi">{{ pub.authors | replace: "Sole author", "Tác giả duy nhất" | replace: "With ", "Cùng với " | replace: " & ", " và " | replace: "(alphabetical)", "(theo thứ tự bảng chữ cái)" }}</span></p>{% endif %}

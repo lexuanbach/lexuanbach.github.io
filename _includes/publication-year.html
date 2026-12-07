@@ -7,6 +7,7 @@
   {% for pub in include.publications %}
     {% assign is_selected = false %}
     {% if pub.selection_rank == 'A' or pub.selection_rank == 'A*' or pub.selection_rank == 'Q1' %}{% assign is_selected = true %}{% endif %}
-    {% include publication.html pub=pub selected=is_selected %}
+    {% if is_selected %}{% assign publication_number = publication_number | plus: 1 %}{% endif %}
+    {% include publication.html pub=pub selected=is_selected number=publication_number %}
   {% endfor %}
 </section>
