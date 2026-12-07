@@ -11,12 +11,26 @@
 
 # ------------------------------------------------------- Program committees ---
 
+- venue: "ICAPS 2027"
+  name: "International Conference on Automated Planning and Scheduling"
+  year: 2027
+  role: "pc"
+  role_label: "Program Committee Member"
+  area: "Artificial Intelligence"
+
 - venue: "ISSTA 2027"
   name: "ACM SIGSOFT International Symposium on Software Testing and Analysis"
   year: 2027
   role: "pc"
   role_label: "Program Committee Member"
   area: "Software Engineering"
+
+- venue: "ACIIDS 2027"
+  name: "Asian Conference on Intelligent Information and Database Systems"
+  year: 2027
+  role: "pc"
+  role_label: "Program Committee Member"
+  area: "Artificial Intelligence"
 
 - venue: "WSDM 2027"
   name: "ACM International Conference on Web Search and Data Mining"
