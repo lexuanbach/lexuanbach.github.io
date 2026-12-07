@@ -21,7 +21,7 @@
     <span id="filter-count" class="filter-count" role="status" aria-live="polite"><span class="t-en">{{ selected_count }} of {{ site.data.publications.size }} entries</span><span class="t-vi">{{ selected_count }} / {{ site.data.publications.size }} công bố</span></span>
   </div>
   <p id="publication-empty" hidden><span class="t-en">No selected publications in this area. Check “All” to see the complete record.</span><span class="t-vi">Chưa có công bố chọn lọc trong hướng này. Chọn “Tất cả” để xem danh sách đầy đủ.</span></p>
-  {% assign publication_number = 0 %}
+  {% assign publication_number = selected_count | plus: 1 %}
   <div id="publication-list">
     {% assign year_groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
     {% for year_group in year_groups %}

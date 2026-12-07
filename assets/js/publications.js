@@ -13,7 +13,10 @@
       entry.hidden = !(all.checked || entry.dataset.selected === 'true') ||
         !(topic.value === 'all' || topic.value === entry.dataset.pillar);
       if (!entry.hidden) count++;
-      entry.querySelector('.publication-number').textContent = entry.hidden ? '' : '[' + count + ']';
+    });
+    let number = count;
+    entries.forEach(function (entry) {
+      entry.querySelector('.publication-number').textContent = entry.hidden ? '' : '[' + number-- + ']';
     });
     document.querySelectorAll('.publication-year').forEach(function (group) {
       group.hidden = !group.querySelector('.publication:not([hidden])');
