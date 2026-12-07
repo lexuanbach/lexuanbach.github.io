@@ -1,7 +1,10 @@
 ---
 layout: default
 is_contact: true
+title: "Contact — Xuan-Bach Le"
 ---
+
+# <span class="t-en">Contact</span><span class="t-vi">Liên hệ</span>
 
 * <span class="t-en">Email:</span><span class="t-vi">Email:</span> [lexuanbach@hcmut.edu.vn](mailto:lexuanbach@hcmut.edu.vn)
 

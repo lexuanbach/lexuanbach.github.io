@@ -1,3 +1,17 @@
+# Xuan-Bach Le — academic website
+
+Jekyll site hosted on GitHub Pages. The shared layout and `css/academic.css` style the homepage, Students, Services, and Contact pages. The site uses system fonts and native HTML disclosures; no frontend build step is required.
+
+## Publications
+
+The homepage defaults to **Selected publications**. In `_data/publications.yml`, set `selection_rank` to `"A"`, `"A*"`, or `"Q1"` only when supported by the venue metadata. Entries without a qualifying value stay in **All**. Keep the actual track (including Findings or NIER) in the venue name; do not assign the main conference rank automatically to workshops, exhibitions, or artifact papers.
+
+`_includes/publications.html` applies selection at build time, so nonselected entries do not flash on load. `assets/js/publications.js` combines the All checkbox with the research-area filter. Every new visit defaults to Selected; EN/VI is remembered independently. Publication details use native disclosures and work without JavaScript.
+
+Build with an installed Jekyll 3.9 environment using `jekyll build`. Check both languages, mobile layout, Selected/All, topic filters, and publication links after changes.
+
+## Original theme
+
 # Researcher
 
 ### [Demo Website](http://ankitsultana.com/researcher)

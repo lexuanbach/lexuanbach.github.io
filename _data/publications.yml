@@ -1,3 +1,8 @@
+# Selected view uses explicit selection_rank: A, A*, or Q1.
+# Ranks follow the venue metadata below; track names remain visible.
+# Unclassified entries, artifacts and thesis remain available in All.
+# ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
+# https://formal-analysis.com/iceccs/2026/
 - id: '53'
   pillar: agents
   status: To appear
@@ -215,6 +220,7 @@
 # KDD's notice reports approximately 17.8% for 1,588 valid Cycle 1 submissions;
 # this differs from the public FAQ's 19%, so the displayed figure is attributed.
 - id: "47"
+  selection_rank: "A*"
   pillar: "agents"
   status: "To appear"
   number: "[47]"
@@ -250,6 +256,7 @@
 # The 32 major-revision decisions are excluded. Direct acceptance alone: 7.6%.
 # The original abstract has not yet been located; this is explicitly a summary.
 - id: "46"
+  selection_rank: "A"
   pillar: "verified"
   status: "To appear"
   number: "[46]"
@@ -284,6 +291,7 @@
 
 
 - id: "45"
+  selection_rank: "A"
   pillar: "agents"
   status: "To appear"
   number: "[45]"
@@ -327,6 +335,7 @@
     }
 
 - id: "44"
+  selection_rank: "A"
   pillar: "applied"
   status: "To appear"
   number: "[44]"
@@ -367,6 +376,7 @@
     }
 
 - id: "43"
+  selection_rank: "A"
   pillar: "agents"
   status: "To appear"
   number: "[43]"
@@ -415,6 +425,7 @@
     }
 
 - id: "42"
+  selection_rank: "A"
   pillar: "agents"
   status: "To appear"
   number: "[42]"
@@ -463,6 +474,7 @@
     }
 
 - id: "41"
+  selection_rank: "A"
   pillar: "applied"
   status: "To appear"
   number: "[41]"
@@ -511,6 +523,7 @@
     }
 
 - id: "40"
+  selection_rank: "A"
   pillar: "applied"
   status: "To appear"
   number: "[40]"
@@ -546,6 +559,7 @@
     }
 
 - id: "39"
+  selection_rank: "A"
   pillar: "applied"
   status: "To appear"
   number: "[39]"
@@ -582,6 +596,7 @@
     }
 
 - id: "38"
+  selection_rank: "Q1"
   pillar: "agents"
   status: "To appear"
   number: "[38]"
@@ -741,6 +756,7 @@
     }
 
 - id: "34"
+  selection_rank: "A"
   pillar: "quantum"
   status: "Published"
   number: "[34]"
@@ -791,6 +807,7 @@
     }
 
 - id: "33"
+  selection_rank: "A"
   pillar: "agents"
   status: "Published"
   number: "[33]"
@@ -841,6 +858,7 @@
     }
 
 - id: "32"
+  selection_rank: "A"
   pillar: "applied"
   status: "Published"
   number: "[32]"
@@ -891,6 +909,7 @@
     }
 
 - id: "31"
+  selection_rank: "A"
   pillar: "agents"
   status: "Published"
   number: "[31]"
@@ -938,6 +957,7 @@
     }
 
 - id: "30"
+  selection_rank: "A"
   pillar: "applied"
   status: "Published"
   number: "[30]"
@@ -1020,6 +1040,7 @@
     }
 
 - id: "28"
+  selection_rank: "A*"
   pillar: "agents"
   status: "Published"
   number: "[28]"
@@ -1064,6 +1085,7 @@
     }
 
 - id: "27"
+  selection_rank: "A*"
   pillar: "agents"
   status: "To appear"
   number: "[27]"
@@ -1101,6 +1123,7 @@
     }
 
 - id: "26"
+  selection_rank: "A*"
   pillar: "verified"
   status: "To appear"
   number: "[26]"
@@ -1137,6 +1160,7 @@
     }
 
 - id: "25"
+  selection_rank: "A"
   pillar: "agents"
   status: "Published"
   number: "[25]"
@@ -1301,6 +1325,7 @@
     }
 
 - id: "21"
+  selection_rank: "A*"
   pillar: "verified"
   status: "Published"
   number: "[21]"
@@ -1346,6 +1371,7 @@
     }
 
 - id: "20"
+  selection_rank: "A*"
   pillar: "agents"
   status: "Published"
   number: "[20]"
@@ -1484,6 +1510,7 @@
     }
 
 - id: "17"
+  selection_rank: "A"
   pillar: "agents"
   status: "To appear"
   number: "[17]"
@@ -1843,6 +1870,7 @@
     }
 
 - id: "9"
+  selection_rank: "A*"
   pillar: "autonomy"
   number: "[9]"
   authors: "With Dominik, Leon, Alexander & Luke Ong"
@@ -1865,9 +1893,6 @@
     - type: "paper"
       url: "/publication/rl24.pdf"
       icon: "📄"
-    - type: "poster"
-      url: "/slides/irl24-poster.png"
-      icon: "📊"
     - type: "doi"
       url: "https://doi.org/10.52202/079017-3718"
       icon: "🔗"
@@ -1886,6 +1911,7 @@
     }
 
 - id: "8"
+  selection_rank: "A*"
   pillar: "quantum"
   number: "[8]"
   authors: "With Shang-Wei Lin, Sun Jun & David Sanan"
@@ -1938,7 +1964,7 @@
   publication_details: "pp. 43–52 · 2020 · ISBN 978-1-7281-8558-3"
   title: "Automatic Verification of Multi-threaded Programs by Inference of Rely-Guarantee Specifications"
   venue:
-    name: "ICECCS 2020 (CORE Rank A)"
+    name: "ICECCS 2020"
     url: "https://formal-analysis.com/iceccs/2020/"
     location: "Singapore"
     date: "March 2021"
@@ -1973,6 +1999,7 @@
     }
 
 - id: "6"
+  selection_rank: "A*"
   pillar: "verified"
   number: "[6]"
   authors: "With Pablo Barceló, Chih-Duo Hong, Anthony W. Lin & Reino Niskanen (alphabetical)"
@@ -2060,6 +2087,7 @@
     }
 
 - id: "4"
+  selection_rank: "A"
   pillar: "verified"
   number: "[4]"
   authors: "With Aquinas Hobor"

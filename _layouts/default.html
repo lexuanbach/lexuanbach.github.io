@@ -1,129 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
-    <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="blog, accent, {{ site.author }}, {{ site.title }}, jekyll">
-    <meta name="author" content="{{ site.author }}">
-    {% if page.url == "/404.html" %}
-        <meta http-equiv="refresh" content="5; url=/">
-    {% endif %}
-    {% if page.description %}
-        {% assign desc = page.description %}
-    {% else %}
-        {% assign desc = site.description %}
-    {% endif %}
-    {% if page.url %}
-        {% assign url = site.url | append: site.baseurl | append: page.url %}
-    {% else %}
-        {% assign url = site.url | append: site.baseurl | append: page.url %}
-    {% endif %}
-    <meta name="description" content="{{ desc }}">
-    <link href='https://fonts.googleapis.com/css?family=Inconsolata:400,700' rel='stylesheet' type='text/css'>
-    <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="/feed.xml" />
-    <link rel="stylesheet" href="{{ site.baseurl }}/css/main.css">
-    {% if site.favicon %}
-        <link rel="icon" type="image/ico" href="{{ site.favicon_location }}">
-        <link rel="shortcut-icon" type="image/ico" href="{{ site.favicon_location }}">
-    {% endif %}
-    {% if site.twitter_username %}
-        <link rel="author" href="https://twitter.com/{{ site.twitter_username }}">
-    {% endif %}
-    <!-- Facebook Open Graph -->
-    <meta name="og:description" content="{{ desc }}">
-    <meta name="og:title" content="{{ site.title }}">
-    <meta name="og:url" content="{{ url }}">
-    <meta name="og:type" content="article">
-    {% if site.og_image %}
-        <meta name="og:image" content="{{ site.og_image }}">
-    {% endif %}
-    {% if site.facebook_id %}
-        <meta name="fb:admins" content="{{ site.facebook_id }}">
-    {% endif %}
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="{{ site.title }}">
-    <meta name="twitter:description" content="{{ desc }}">
-    <meta name="twitter:url" content="{{ url }}">
-    {% if site.twitter_image %}
-        <meta name="twitter:image" content="{{ site.twitter_image }}">
-    {% else %}
-        <meta name="twitter:image" content="{{ site.profile_picture }}">
-    {% endif %}
-    <script>
-        // Language: English by default; the choice is remembered (or forced with ?lang=vi).
-        (function () {
-            var lang = 'en';
-            try {
-                var q = /[?&]lang=(en|vi)(&|$)/.exec(location.search);
-                if (q) { lang = q[1]; localStorage.setItem('lang', lang); }
-                else {
-                    var saved = localStorage.getItem('lang');
-                    if (saved === 'vi' || saved === 'en') { lang = saved; }
-                }
-            } catch (e) {}
-            document.documentElement.setAttribute('data-lang', lang);
-            document.documentElement.lang = lang;
-        })();
-        function setLang(lang) {
-            document.documentElement.setAttribute('data-lang', lang);
-            document.documentElement.lang = lang;
-            try { localStorage.setItem('lang', lang); } catch (e) {}
-        }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="author" content="Xuan-Bach Le">
+  <meta name="theme-color" content="#fafbf9">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/me.jpg' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="{{ '/css/academic.css' | relative_url }}">
+  <script>
+    (function () {
+      var lang = 'en';
+      var query = /[?&]lang=(en|vi)(&|$)/.exec(location.search);
+      try { lang = query ? query[1] : localStorage.getItem('lang') || 'en'; } catch (_) { if (query) lang = query[1]; }
+      if (lang !== 'vi') lang = 'en';
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang;
+    })();
+    function setLang(lang) {
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('lang', lang); } catch (_) {}
+      document.querySelectorAll('.lang-btn').forEach(function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+      });
+    }
+  </script>
 </head>
 <body>
-    <div class="wrapper">
-        <div class="navbar container">
-            {% if site.ins_logo %}
-                <img id="ins-logo" src="{{ site.ins_logo }}" />
-            {% endif %}
-            <a id="author-name" class="alignable pull-left" href="{{ site.baseurl }}">{{ site.title }}</a>
-            <ul id="navlist" class="alignable pull-right navbar-ul">
-                {% for x in site.nav %}
-                    {% if x.name == "Resume" %}
-                        <li class="alignable pull-left nav-list"><a target="_blank" href="{{ x.link }}">{% include t.html en=x.name vi=x.name_vi %}</a>
-                    {% else %}
-                        <li class="alignable pull-left nav-list"><a href="{{ x.link }}">{% include t.html en=x.name vi=x.name_vi %}</a>
-                    {% endif %}
-                    {% if forloop.last == false %}
-                        /
-                    {% endif %}
-                        </li>
-                {% endfor %}
-                <li class="alignable pull-left nav-list lang-switch">
-                    <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')" aria-label="English">EN</button><span class="lang-sep">|</span><button type="button" class="lang-btn" data-lang="vi" onclick="setLang('vi')" aria-label="Tiếng Việt">VI</button>
-                </li>
-            </ul>
-        </div>
-        <div style="clear:both"></div>
-        <hr>
-        {% if page.is_contact == true %}
-            <div class="container content contact">
-        {% else %}
-            <div class="container content">
-        {% endif %}
-                {{ content }}
-                {% if site.footer == true %}
-                    <hr />
-                    <p style="text-align: center; margin-bottom: 10px">
-                    <a href="{{ site.footer_url }}" style="color: black"><small>{% include t.html en=site.footer_text vi=site.footer_text_vi %}</small></a>
-                    </p>
-                {% endif %}
-            </div>
+  <a class="skip-link" href="#main-content"><span class="t-en">Skip to content</span><span class="t-vi">Đến nội dung chính</span></a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-name" href="{{ '/' | relative_url }}">Xuan-Bach Le<span>HCMUT · RAISE Lab</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        {% for item in site.nav %}<a href="{{ item.link | relative_url }}"{% if page.url == item.active_url %} aria-current="page"{% endif %}>{% include t.html en=item.name vi=item.name_vi %}</a>{% endfor %}
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')" aria-label="English">EN</button>
+        <button type="button" class="lang-btn" data-lang="vi" onclick="setLang('vi')" aria-label="Tiếng Việt">VI</button>
+      </div>
     </div>
-    {% if site.tracking_id %}
-        <script>
-          (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-          (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-          m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-          })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-          ga('create', '{{ site.tracking_id }}', 'auto');
-          ga('send', 'pageview');
-        </script>
-    {% endif %}
+  </header>
+  <main id="main-content" class="container{% if page.is_contact %} contact{% endif %}">
+    {{ content }}
+  </main>
+  <footer class="site-footer container">
+    <p>Xuan-Bach Le <span class="footer-separator">/</span> <span class="t-en">Ho Chi Minh City University of Technology</span><span class="t-vi">Trường Đại học Bách khoa – ĐHQG-HCM</span></p>
+    <a href="mailto:lexuanbach@hcmut.edu.vn">lexuanbach@hcmut.edu.vn</a>
+  </footer>
+  <script>setLang(document.documentElement.lang);</script>
+  {% if site.tracking_id %}
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    ga('create', '{{ site.tracking_id }}', 'auto'); ga('send', 'pageview');
+  </script>
+  {% endif %}
 </body>
-<footer>
-</footer>
+</html>

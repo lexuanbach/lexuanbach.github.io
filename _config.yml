@@ -1,6 +1,6 @@
 title: Xuan-Bach Le
 url: "https://lexuanbach.github.io"
-baseurl: "/"
+baseurl: ""
 
 markdown: kramdown
 #ins_logo: "./bits-logo.png"
@@ -16,19 +16,26 @@ sass:
     style: compressed
     sass_dir: _sass
 
+description: "Xuan-Bach Le, Lecturer at HCMUT and head of RAISE Lab. Reliable AI, formal methods, and software engineering."
 nav:
- - name: "Home"
-   name_vi: "Trang chủ"
-   link: "index"
+ - name: "Research"
+   name_vi: "Nghiên cứu"
+   link: "/#research"
+ - name: "Publications"
+   name_vi: "Công bố"
+   link: "/#publications"
  - name: "Students"
    name_vi: "Sinh viên"
-   link: "students"
+   link: "/students"
+   active_url: "/students.html"
  - name: "Services"
    name_vi: "Học thuật"
-   link: "services"
- - name: "Resume"
+   link: "/services"
+   active_url: "/services.html"
+ - name: "CV"
    name_vi: "CV"
-   link: "cv.pdf"
+   link: "/cv.pdf"
  - name: "Contact"
    name_vi: "Liên hệ"
-   link: "contact"
+   link: "/contact"
+   active_url: "/contact.html"
