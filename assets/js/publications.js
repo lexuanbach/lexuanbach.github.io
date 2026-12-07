@@ -14,6 +14,9 @@
         !(topic.value === 'all' || topic.value === entry.dataset.pillar);
       if (!entry.hidden) count++;
     });
+    document.querySelectorAll('.publication-year').forEach(function (group) {
+      group.hidden = !group.querySelector('.publication:not([hidden])');
+    });
     heading.querySelector('.t-en').textContent = all.checked ? 'All publications' : 'Selected publications';
     heading.querySelector('.t-vi').textContent = all.checked ? 'Tất cả công bố' : 'Công bố chọn lọc';
     const counter = document.getElementById('filter-count');

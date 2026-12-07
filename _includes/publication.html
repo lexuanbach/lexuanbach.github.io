@@ -1,7 +1,7 @@
 {% assign pub = include.pub %}
 <article class="publication" id="publication-{{ pub.id }}" data-pillar="{{ pub.pillar }}" data-selected="{{ include.selected }}"{% unless include.selected %} hidden{% endunless %} aria-labelledby="title-{{ pub.id }}">
   <div class="publication-body">
-    <h3 class="publication-title" id="title-{{ pub.id }}">{{ pub.title }}</h3>
+    <h4 class="publication-title" id="title-{{ pub.id }}">{{ pub.title }}</h4>
     {% if pub.authors and pub.authors != '' %}<p class="publication-authors"><span class="t-en">{{ pub.authors }}</span><span class="t-vi">{{ pub.authors | replace: "Sole author", "Tác giả duy nhất" | replace: "With ", "Cùng với " | replace: " & ", " và " | replace: "(alphabetical)", "(theo thứ tự bảng chữ cái)" }}</span></p>{% endif %}
     <p class="publication-venue">
       {% assign venue_short = pub.venue.name | split: ' (' | first %}
@@ -10,15 +10,14 @@
       {% if pub.status and pub.status != '' and pub.status != 'Published' %}<span class="pub-status">{% include term.html v=pub.status %}</span>{% endif %}
     </p>
     {% if pub.award and pub.award != '' %}<p class="pub-award">{% include term.html v=pub.award %}</p>{% endif %}
-    <div class="publication-links">
+    <div class="publication-actions">
       {% for link in pub.links %}
         {% assign label = link.type | capitalize %}
         {% if link.type == 'doi' %}{% assign label = 'DOI' %}{% endif %}
         {% if link.type == 'archive DOI' %}{% assign label = 'Archive DOI' %}{% endif %}
         <a href="{{ link.url }}" class="pub-link">{% include term.html v=label %}</a>
       {% endfor %}
-    </div>
-    <div class="publication-details">
+
       {% if pub.abstract and pub.abstract != '' %}
       <details class="pub-detail"><summary><span class="t-en">{{ pub.abstract_label | default: 'Abstract' }}</span><span class="t-vi">{{ pub.abstract_label_vi | default: 'Tóm tắt' }}</span></summary><div class="detail-content">{{ pub.abstract }}</div></details>
       {% endif %}

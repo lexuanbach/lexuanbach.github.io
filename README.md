@@ -4,7 +4,7 @@ Jekyll site hosted on GitHub Pages. The shared layout and `css/academic.css` sty
 
 ## Publications
 
-The homepage defaults to **Selected publications**. In `_data/publications.yml`, set `selection_rank` to `"A"`, `"A*"`, or `"Q1"` only when supported by the venue metadata. Entries without a qualifying value stay in **All**. Keep the actual track (including Findings or NIER) in the venue name; do not assign the main conference rank automatically to workshops, exhibitions, or artifact papers.
+The homepage defaults to **Selected publications**, grouped by descending year with one **2025 and earlier** group. Set the numeric `year` to the conference edition year, or the publication year for a journal article or thesis; the proceedings imprint year in BibTeX may differ. Empty year groups are hidden when filtering. In `_data/publications.yml`, set `selection_rank` to `"A"`, `"A*"`, or `"Q1"` only when supported by the venue metadata. Entries without a qualifying value stay in **All**. Keep the actual track (including Findings or NIER) in the venue name; do not assign the main conference rank automatically to workshops, exhibitions, or artifact papers.
 
 `_includes/publications.html` applies selection at build time, so nonselected entries do not flash on load. `assets/js/publications.js` combines the All checkbox with the research-area filter. Every new visit defaults to Selected; EN/VI is remembered independently. Publication details use native disclosures and work without JavaScript.
 

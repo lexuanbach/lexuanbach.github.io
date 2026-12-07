@@ -1,9 +1,12 @@
+# year: conference edition year (journal/thesis publication year otherwise).
+# Keep proceedings imprint years in BibTeX; they can differ from the conference year.
 # Selected view uses explicit selection_rank: A, A*, or Q1.
 # Ranks follow the venue metadata below; track names remain visible.
 # Unclassified entries, artifacts and thesis remain available in All.
 # ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
 # https://formal-analysis.com/iceccs/2026/
 - id: '53'
+  year: 2026
   pillar: agents
   status: To appear
   number: '[53]'
@@ -38,6 +41,7 @@
       note = {Accepted, Verified Artifact; software archive DOI: 10.5281/zenodo.23031587}
     }
 - id: '52'
+  year: 2026
   pillar: applied
   status: To appear
   number: '[52]'
@@ -72,6 +76,7 @@
       note = {Accepted, Open Artifact; software archive DOI: 10.5281/zenodo.23032080}
     }
 - id: '51'
+  year: 2026
   pillar: quantum
   status: To appear
   number: '[51]'
@@ -107,6 +112,7 @@
     }
 
 - id: "50"
+  year: 2026
   pillar: "agents"
   status: "To appear"
   number: "[50]"
@@ -144,6 +150,7 @@
     }
 
 - id: "49"
+  year: 2026
   pillar: "quantum"
   status: "To appear"
   number: "[49]"
@@ -181,6 +188,7 @@
     }
 
 - id: "48"
+  year: 2026
   pillar: "applied"
   status: "To appear"
   number: "[48]"
@@ -220,6 +228,7 @@
 # KDD's notice reports approximately 17.8% for 1,588 valid Cycle 1 submissions;
 # this differs from the public FAQ's 19%, so the displayed figure is attributed.
 - id: "47"
+  year: 2027
   selection_rank: "A*"
   pillar: "agents"
   status: "To appear"
@@ -256,6 +265,7 @@
 # The 32 major-revision decisions are excluded. Direct acceptance alone: 7.6%.
 # The original abstract has not yet been located; this is explicitly a summary.
 - id: "46"
+  year: 2027
   selection_rank: "A"
   pillar: "verified"
   status: "To appear"
@@ -291,6 +301,7 @@
 
 
 - id: "45"
+  year: 2027
   selection_rank: "A"
   pillar: "agents"
   status: "To appear"
@@ -335,6 +346,7 @@
     }
 
 - id: "44"
+  year: 2027
   selection_rank: "A"
   pillar: "applied"
   status: "To appear"
@@ -376,6 +388,7 @@
     }
 
 - id: "43"
+  year: 2027
   selection_rank: "A"
   pillar: "agents"
   status: "To appear"
@@ -425,6 +438,7 @@
     }
 
 - id: "42"
+  year: 2027
   selection_rank: "A"
   pillar: "agents"
   status: "To appear"
@@ -474,6 +488,7 @@
     }
 
 - id: "41"
+  year: 2027
   selection_rank: "A"
   pillar: "applied"
   status: "To appear"
@@ -523,6 +538,7 @@
     }
 
 - id: "40"
+  year: 2027
   selection_rank: "A"
   pillar: "applied"
   status: "To appear"
@@ -559,6 +575,7 @@
     }
 
 - id: "39"
+  year: 2027
   selection_rank: "A"
   pillar: "applied"
   status: "To appear"
@@ -596,6 +613,7 @@
     }
 
 - id: "38"
+  year: 2026
   selection_rank: "Q1"
   pillar: "agents"
   status: "To appear"
@@ -642,6 +660,7 @@
     }
 
 - id: "37"
+  year: 2026
   pillar: "agents"
   status: "To appear"
   number: "[37]"
@@ -680,6 +699,7 @@
     }
 
 - id: "36"
+  year: 2026
   pillar: "verified"
   status: "To appear"
   number: "[36]"
@@ -718,6 +738,7 @@
     }
 
 - id: "35"
+  year: 2026
   pillar: "applied"
   status: "To appear"
   number: "[35]"
@@ -756,6 +777,7 @@
     }
 
 - id: "34"
+  year: 2026
   selection_rank: "A"
   pillar: "quantum"
   status: "Published"
@@ -807,6 +829,7 @@
     }
 
 - id: "33"
+  year: 2026
   selection_rank: "A"
   pillar: "agents"
   status: "Published"
@@ -858,6 +881,7 @@
     }
 
 - id: "32"
+  year: 2026
   selection_rank: "A"
   pillar: "applied"
   status: "Published"
@@ -909,6 +933,7 @@
     }
 
 - id: "31"
+  year: 2026
   selection_rank: "A"
   pillar: "agents"
   status: "Published"
@@ -957,6 +982,7 @@
     }
 
 - id: "30"
+  year: 2026
   selection_rank: "A"
   pillar: "applied"
   status: "Published"
@@ -1005,6 +1031,7 @@
     }
 
 - id: "29"
+  year: 2026
   pillar: "quantum"
   status: "To appear"
   number: "[29]"
@@ -1040,6 +1067,7 @@
     }
 
 - id: "28"
+  year: 2026
   selection_rank: "A*"
   pillar: "agents"
   status: "Published"
@@ -1085,6 +1113,7 @@
     }
 
 - id: "27"
+  year: 2026
   selection_rank: "A*"
   pillar: "agents"
   status: "To appear"
@@ -1123,6 +1152,7 @@
     }
 
 - id: "26"
+  year: 2026
   selection_rank: "A*"
   pillar: "verified"
   status: "To appear"
@@ -1160,6 +1190,7 @@
     }
 
 - id: "25"
+  year: 2026
   selection_rank: "A"
   pillar: "agents"
   status: "Published"
@@ -1208,6 +1239,7 @@
     }
 
 - id: "24"
+  year: 2026
   pillar: "applied"
   status: "To appear"
   number: "[24]"
@@ -1246,6 +1278,7 @@
     }
 
 - id: "23"
+  year: 2026
   pillar: "autonomy"
   status: "To appear"
   number: "[23]"
@@ -1284,6 +1317,7 @@
     }
 
 - id: "22"
+  year: 2026
   pillar: "applied"
   status: "To appear"
   number: "[22]"
@@ -1325,6 +1359,7 @@
     }
 
 - id: "21"
+  year: 2026
   selection_rank: "A*"
   pillar: "verified"
   status: "Published"
@@ -1371,6 +1406,7 @@
     }
 
 - id: "20"
+  year: 2026
   selection_rank: "A*"
   pillar: "agents"
   status: "Published"
@@ -1424,6 +1460,7 @@
     }
 
 - id: "19"
+  year: 2026
   pillar: "applied"
   number: "[19]"
   authors: "With Dung-Cam Quang & Tho Quan"
@@ -1461,6 +1498,7 @@
     }
 
 - id: "18"
+  year: 2026
   pillar: "applied"
   status: "Published"
   number: "[18]"
@@ -1510,6 +1548,7 @@
     }
 
 - id: "17"
+  year: 2026
   selection_rank: "A"
   pillar: "agents"
   status: "To appear"
@@ -1546,6 +1585,7 @@
     }
 
 - id: "16"
+  year: 2026
   pillar: "applied"
   number: "[16]"
   authors: "With Huu-Thanh Phan & Tho Quan"
@@ -1594,6 +1634,7 @@
     }
 
 - id: "15"
+  year: 2026
   pillar: "applied"
   number: "[15]"
   authors: "With Dung-Cam Quang, Vinh Q. Vo & Tho Quan"
@@ -1637,6 +1678,7 @@
     }
 
 - id: "14"
+  year: 2026
   pillar: "agents"
   number: "[14]"
   authors: "With Hoang-Quoc-Bao Hua"
@@ -1684,6 +1726,7 @@
     }
 
 - id: "13"
+  year: 2026
   pillar: "agents"
   number: "[13]"
   authors: "With Thi-Hong-Cuc Le"
@@ -1732,6 +1775,7 @@
     }
 
 - id: "12"
+  year: 2026
   pillar: "autonomy"
   number: "[12]"
   authors: "With Thanh-Hai Tran"
@@ -1778,6 +1822,7 @@
     }
 
 - id: "11"
+  year: 2026
   pillar: "applied"
   number: "[11]"
   authors: "With Phong Chung, Kha Le-Minh & Tho Quan"
@@ -1824,6 +1869,7 @@
     }
 
 - id: "10"
+  year: 2026
   pillar: "agents"
   number: "[10]"
   authors: "With Khoa Phan & Tho Quan"
@@ -1870,6 +1916,7 @@
     }
 
 - id: "9"
+  year: 2024
   selection_rank: "A*"
   pillar: "autonomy"
   number: "[9]"
@@ -1911,6 +1958,7 @@
     }
 
 - id: "8"
+  year: 2022
   selection_rank: "A*"
   pillar: "quantum"
   number: "[8]"
@@ -1957,6 +2005,7 @@
     }
 
 - id: "7"
+  year: 2020
   pillar: "verified"
   number: "[7]"
   authors: "With David Sanan, Sun Jun & Shang-Wei Lin"
@@ -1999,6 +2048,7 @@
     }
 
 - id: "6"
+  year: 2019
   selection_rank: "A*"
   pillar: "verified"
   number: "[6]"
@@ -2042,6 +2092,7 @@
     }
 
 - id: "5"
+  year: 2018
   pillar: "verified"
   number: "[5]"
   authors: "With Aquinas Hobor & Anthony W. Lin"
@@ -2087,6 +2138,7 @@
     }
 
 - id: "4"
+  year: 2018
   selection_rank: "A"
   pillar: "verified"
   number: "[4]"
@@ -2136,6 +2188,7 @@
     }
 
 - id: "3"
+  year: 2017
   pillar: "verified"
   number: "[3]"
   authors: "With Thanh-Toan Nguyen, Wei-Ngan Chin & Aquinas Hobor"
@@ -2184,6 +2237,7 @@
     }
 
 - id: "2"
+  year: 2016
   pillar: "verified"
   number: "[2]"
   authors: "With Aquinas Hobor & Anthony W. Lin"
@@ -2229,6 +2283,7 @@
     }
 
 - id: "1"
+  year: 2012
   pillar: "verified"
   number: "[1]"
   authors: "With Cristian Gherghina & Aquinas Hobor"
@@ -2274,6 +2329,7 @@
     }
 
 - id: "phd"
+  year: 2017
   pillar: "verified"
   number: "[PhD]"
   authors: ""
