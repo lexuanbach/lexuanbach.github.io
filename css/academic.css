@@ -148,7 +148,17 @@ main.container { padding-top:42px; min-height:65vh; }
 .pub-detail[open] summary::before { content:'−'; }
 .detail-content { margin-top:12px; padding:20px 24px; background:var(--soft); border-radius:3px; font-size:14px; line-height:1.8; overflow-wrap:anywhere; }
 .detail-content p:last-child { margin-bottom:0; }
-.publication-tags { display:flex; flex-wrap:wrap; gap:8px 18px; color:var(--muted); font-size:12px; margin-top:10px; }
+/* Muted topic colors keep keywords readable without competing with titles. */
+.publication-tags { display:flex; flex-wrap:wrap; gap:6px; list-style:none; padding:0; margin:9px 0 11px; }
+.publication-keyword { --keyword-ink:#3f566d; --keyword-bg:#edf1f5; --keyword-border:#dbe2e9; color:var(--keyword-ink); background:var(--keyword-bg); border:1px solid var(--keyword-border); border-radius:4px; padding:2px 8px; max-width:100%; font-size:12px; font-weight:500; line-height:1.55; overflow-wrap:anywhere; }
+.keyword-ai { --keyword-ink:#3f566d; --keyword-bg:#edf1f5; --keyword-border:#dbe2e9; }
+.keyword-verification { --keyword-ink:#3e6150; --keyword-bg:#edf3ee; --keyword-border:#d6e3d9; }
+.keyword-nlp { --keyword-ink:#69516d; --keyword-bg:#f3eef4; --keyword-border:#e3d9e5; }
+.keyword-theory { --keyword-ink:#75602f; --keyword-bg:#f6f1e6; --keyword-border:#e8dfc8; }
+.keyword-rag { --keyword-ink:#356466; --keyword-bg:#eaf3f2; --keyword-border:#cfe3e0; }
+.keyword-quantum { --keyword-ink:#535b80; --keyword-bg:#eeeff6; --keyword-border:#dcdeeb; }
+.keyword-rl { --keyword-ink:#845841; --keyword-bg:#f6eee8; --keyword-border:#e9dacf; }
+.keyword-logic { --keyword-ink:#805462; --keyword-bg:#f5ecef; --keyword-border:#e9d7de; }
 .bibtex-content { position:relative; }
 .bibtex-content pre { font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace; white-space:pre-wrap; overflow-wrap:anywhere; padding-top:20px; }
 .bibtex-copy { display:block; margin-left:auto; font-size:12px; padding:4px 10px; border:1px solid #aab8c3; background:transparent; color:var(--accent); border-radius:3px; }

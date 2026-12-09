@@ -18,7 +18,15 @@
     url: https://conf.researchr.org/home/saner-2027
     location: ""
     date: ""
-  tags: []
+  tags:
+  - text: Coding Agents
+    class: ai
+  - text: Software Testing
+    class: verification
+  - text: Continuous Integration
+    class: theory
+  - text: Mining Software Repositories
+    class: rag
   links: []
   abstract: "A green continuous-integration build can reflect better code or fewer checks. We study verification-weakening changes, which remove, disable or relax an existing check, in agent-authored and human-authored pull requests. We define four classes and apply the same detector to both groups using git histories from 738 repositories. We validate flagged changes against reconstructed repository content and blinded manual labels. The proportion of correct findings is 0.80 across 402 structurally resolved items and 0.95 across 81 manually resolved items. The detector recovers 0.78 of actual test removals, with lower coverage for assertion removal and test disabling. Among agent pull requests that touch a test or continuous-integration file, 7.13% contain a weakening change. In recoverable merged pull requests, agents remove checks less often than humans in raw and within-repository comparisons. Matching on repository, time and change size yields an inconclusive odds ratio of 0.85 where one denotes equal odds and the 95% confidence interval is [0.71, 1.02]. For pipeline changes that tolerate failures or remove checks, agents have a raw rate 1.76 times the human rate, but the adjusted odds ratio is 0.95 [0.56, 1.61]. The raw 6.4-fold spread across agents reflects differences in how much code and test code they change. Within repositories, weakening pull requests merge more often. Across removals by all contributors, 5.98% of tests return under the same name within 180 days, almost always through human work. Our study provides a validated detector, a shared human baseline and explicit evidence boundaries for each result."
   bibtex: |
@@ -42,7 +50,15 @@
     url: https://conf.researchr.org/home/saner-2027
     location: ""
     date: ""
-  tags: []
+  tags:
+  - text: Coding Agents
+    class: ai
+  - text: Pull Requests
+    class: verification
+  - text: Replication
+    class: theory
+  - text: Competing Risks
+    class: nlp
   links: []
   abstract: "Autonomous coding agents now open pull requests on public repositories at industrial scale, and the AIDev dataset has turned per-agent acceptance rates, agent orderings and agent–human gaps into widely cited facts about how that work is reviewed. Those numbers rest on analytic choices the literature does not record: which release, which pull-request population, and how pull requests still open at collection time are handled. We re-estimate the three most-repeated claims over 42 specifications spanning four public AIDev releases (456,973 to 7,685,281 pull requests), both pull-request tables and six estimators, including Aalen–Johansen competing-risks incidence, with repository-cluster bootstrap uncertainty throughout; we add a 61-paper screened reporting census, repository-stratified re-estimation and a single-coder audit of AIDev’s own human baseline. Reproduction is graded: the five per-agent rates, their denominators and their merge counts recompute to 0.00 percentage points, the task-type ordering to within 1.0 point, seven of eight further statistics inside a 15% tolerance, while two comparator samples cannot be rebuilt from any public release. We then separate four estimands the literature reports interchangeably. The 90-day merge probability tracks the whole-population naive rate—median 0.34 pp apart, at most 4.78 pp over 36 cells—and sits 0.73 to 26.12 points below the closed-only rate, which on two releases exceeds the largest value the realised population could produce: it does not estimate eventual whole-population acceptance, though it is well defined among closed pull requests. Ten months of follow-up resolve 14.1% of the open pool and those resolutions merge below the snapshot rate, so an open pull request is not a rejection but is not missing at random either. Repository stratification moves Claude Code’s odds of merge against Codex from 0.643 to 1.671 on 0.70% of the pair’s pull requests, and the agent–human odds ratio from 0.758 to 0.330. Only five of 61 screened papers name the release they used. We release the panel, the labels, a per-claim manifest and the code."
   bibtex: |
@@ -67,8 +83,12 @@
     date: December 2026
   publication_details: Verified Artifact · Accepted artifact paper; publication DOI pending. Zenodo DOI identifies the software archive.
   tags:
-  - text: Verified Artifact
+  - text: Runtime Verification
     class: verification
+  - text: Prompt Injection
+    class: ai
+  - text: Conformal Prediction
+    class: theory
   links:
   - type: paper
     url: /publication/ICSOC2026-deon-artifact.pdf
@@ -102,8 +122,12 @@
     date: December 2026
   publication_details: Open Artifact · Accepted artifact paper; publication DOI pending. Zenodo DOI identifies the software archive.
   tags:
-  - text: Open Artifact
-    class: verification
+  - text: Service Orchestration
+    class: nlp
+  - text: Cloud-Edge Continuum
+    class: ai
+  - text: Multi-Objective Optimisation
+    class: theory
   links:
   - type: paper
     url: /publication/ICSOC2026-lexi-artifact.pdf
@@ -137,8 +161,12 @@
     date: December 2026
   publication_details: Open Artifact · Accepted artifact paper; publication DOI pending. Zenodo DOI identifies the software archive.
   tags:
-  - text: Open Artifact
+  - text: Post-Quantum Cryptography
+    class: quantum
+  - text: Mechanized Proofs
     class: verification
+  - text: Microservices
+    class: nlp
   links:
   - type: paper
     url: /publication/ICSOC2026-quantumtrustkg-artifact.pdf

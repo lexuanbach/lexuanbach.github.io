@@ -11,6 +11,11 @@
       {% if pub.status and pub.status != '' and pub.status != 'Published' %}<span class="pub-status">{% include term.html v=pub.status %}</span>{% endif %}
     </p>
     {% if pub.award and pub.award != '' %}<p class="pub-award">{% include term.html v=pub.award %}</p>{% endif %}
+    {% if pub.tags.size > 0 %}
+    <ul class="publication-tags" aria-label="Keywords">
+      {% for tag in pub.tags %}<li class="publication-keyword keyword-{{ tag.class | escape }}">{{ tag.text | escape }}</li>{% endfor %}
+    </ul>
+    {% endif %}
     <div class="publication-actions">
       {% for link in pub.links %}
         {% assign label = link.type | capitalize %}
@@ -25,11 +30,10 @@
       {% if pub.bibtex and pub.bibtex != '' %}
       <details class="pub-detail"><summary>BibTeX</summary><div class="detail-content bibtex-content"><button type="button" class="bibtex-copy" data-copy="bibtex-{{ pub.id }}"><span class="t-en">Copy</span><span class="t-vi">Sao chép</span></button><pre id="bibtex-{{ pub.id }}">{{ pub.bibtex | escape }}</pre><span class="copy-status" role="status"></span></div></details>
       {% endif %}
-      {% if pub.publication_details or pub.tags.size > 0 or pub.venue.date != '' %}
+      {% if pub.publication_details or pub.venue.date != '' %}
       <details class="pub-detail"><summary><span class="t-en">Details</span><span class="t-vi">Chi tiết</span></summary><div class="detail-content">
         {% if pub.venue.location and pub.venue.location != '' %}{{ pub.venue.location }}{% endif %}{% if pub.venue.date and pub.venue.date != '' %} · {{ pub.venue.date }}{% endif %}
         {% if pub.publication_details %}<p>{{ pub.publication_details | escape }}</p>{% endif %}
-        {% if pub.tags.size > 0 %}<p class="publication-tags">{% for tag in pub.tags %}<span>{{ tag.text }}</span>{% endfor %}</p>{% endif %}
       </div></details>
       {% endif %}
       {% if pub.award_image and pub.award_image != '' %}<details class="pub-detail"><summary><span class="t-en">Award photo</span><span class="t-vi">Ảnh giải thưởng</span></summary><div class="detail-content"><a href="{{ pub.award_image }}"><img class="award-photo" src="{{ pub.award_image }}" alt="{{ pub.award | escape }}" loading="lazy"></a></div></details>{% endif %}
