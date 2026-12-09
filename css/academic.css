@@ -134,6 +134,11 @@ main.container { padding-top:42px; min-height:65vh; }
 .publication-venue { font-size:14px; margin-bottom:8px; line-height:1.65; }
 .publication-venue > a { font-weight:600; }
 .venue-track { color:var(--muted); font-size:13px; }
+/* Rank remains explicit in text; color provides a secondary visual cue. */
+.venue-rank { display:inline-block; padding:1px 6px; margin-inline:2px; border:1px solid; border-radius:4px; font-size:12px; font-weight:650; line-height:1.5; white-space:nowrap; vertical-align:baseline; }
+.venue-rank-astar { color:#765522; background:#f5eddb; border-color:#e4d3ac; }
+.venue-rank-a { color:#355877; background:#eaf0f6; border-color:#cedce9; }
+.venue-rank-q1 { color:#365f49; background:#eaf2ec; border-color:#cddfd2; }
 .pub-status { color:var(--accent); font-size:10px; letter-spacing:.2px; white-space:nowrap; padding:2px 6px; background:var(--soft); margin-left:8px; }
 .pub-award { color:#805e23; font-size:12px; margin-block:8px; }
 .publication-actions,.talk-links { display:flex; flex-wrap:wrap; gap:6px 17px; font-size:13px; }

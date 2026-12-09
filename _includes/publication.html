@@ -7,7 +7,26 @@
     <p class="publication-venue">
       {% assign venue_short = pub.venue.name | split: ' (' | first %}
       {% if pub.venue.url and pub.venue.url != '' %}<a href="{{ pub.venue.url }}">{{ venue_short }}</a>{% else %}{{ venue_short }}{% endif %}
-      {% if pub.venue.name contains '(' %}<span class="venue-track">{{ pub.venue.name | remove_first: venue_short }}</span>{% endif %}
+      {% if pub.venue.name contains '(' %}
+        {% assign venue_details = pub.venue.name | remove_first: venue_short %}
+        {% assign rank_label = '' %}
+        {% assign rank_style = '' %}
+        {% if venue_details contains 'Rank A*' %}
+          {% assign rank_label = 'Rank A*' %}
+          {% assign rank_style = 'astar' %}
+        {% elsif venue_details contains 'Rank A' %}
+          {% assign rank_label = 'Rank A' %}
+          {% assign rank_style = 'a' %}
+        {% elsif venue_details contains 'Q1' %}
+          {% assign rank_label = 'Q1' %}
+          {% assign rank_style = 'q1' %}
+        {% endif %}
+        {% if rank_label != '' %}
+          {% capture rank_badge %}<span class="venue-rank venue-rank-{{ rank_style }}">{{ rank_label }}</span>{% endcapture %}
+          {% assign venue_details = venue_details | replace: rank_label, rank_badge %}
+        {% endif %}
+        <span class="venue-track">{{ venue_details }}</span>
+      {% endif %}
       {% if pub.status and pub.status != '' and pub.status != 'Published' %}<span class="pub-status">{% include term.html v=pub.status %}</span>{% endif %}
     </p>
     {% if pub.award and pub.award != '' %}<p class="pub-award">{% include term.html v=pub.award %}</p>{% endif %}
