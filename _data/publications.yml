@@ -5,6 +5,54 @@
 # Unclassified entries, artifacts and thesis remain available in All.
 # ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
 # https://formal-analysis.com/iceccs/2026/
+- id: '55'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[55]'
+  authors: "With Phat T. Tran-Truong, Thi-Hong-Cuc Le & Duy Nguyen"
+  title: "Who Deletes the Tests? A Human Baseline for Verification Weakening in Agent Pull Requests"
+  venue:
+    name: SANER 2027 (CORE Rank A)
+    url: https://conf.researchr.org/home/saner-2027
+    location: ""
+    date: ""
+  tags: []
+  links: []
+  abstract: "A green continuous-integration build can reflect better code or fewer checks. We study verification-weakening changes, which remove, disable or relax an existing check, in agent-authored and human-authored pull requests. We define four classes and apply the same detector to both groups using git histories from 738 repositories. We validate flagged changes against reconstructed repository content and blinded manual labels. The proportion of correct findings is 0.80 across 402 structurally resolved items and 0.95 across 81 manually resolved items. The detector recovers 0.78 of actual test removals, with lower coverage for assertion removal and test disabling. Among agent pull requests that touch a test or continuous-integration file, 7.13% contain a weakening change. In recoverable merged pull requests, agents remove checks less often than humans in raw and within-repository comparisons. Matching on repository, time and change size yields an inconclusive odds ratio of 0.85 where one denotes equal odds and the 95% confidence interval is [0.71, 1.02]. For pipeline changes that tolerate failures or remove checks, agents have a raw rate 1.76 times the human rate, but the adjusted odds ratio is 0.95 [0.56, 1.61]. The raw 6.4-fold spread across agents reflects differences in how much code and test code they change. Within repositories, weakening pull requests merge more often. Across removals by all contributors, 5.98% of tests return under the same name within 180 days, almost always through human work. Our study provides a validated detector, a shared human baseline and explicit evidence boundaries for each result."
+  bibtex: |
+    @inproceedings{trantruong2027whodeletes,
+      author = {Tran-Truong, Phat T. and Le, Thi-Hong-Cuc and Le, Xuan-Bach and Nguyen, Duy},
+      title = {Who Deletes the Tests? A Human Baseline for Verification Weakening in Agent Pull Requests},
+      booktitle = {Proceedings of the 34th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)},
+      year = {2027},
+      note = {To appear}
+    }
+- id: '54'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[54]'
+  authors: "With Phat T. Tran Truong, Thi-Hong-Cuc Le & Duy Nguyen"
+  title: "Open Pull Requests Are Not Missing at Random: Re-Estimating Agentic Pull-Request Findings Across Four AIDev Releases"
+  venue:
+    name: SANER 2027 (CORE Rank A)
+    url: https://conf.researchr.org/home/saner-2027
+    location: ""
+    date: ""
+  tags: []
+  links: []
+  abstract: "Autonomous coding agents now open pull requests on public repositories at industrial scale, and the AIDev dataset has turned per-agent acceptance rates, agent orderings and agent–human gaps into widely cited facts about how that work is reviewed. Those numbers rest on analytic choices the literature does not record: which release, which pull-request population, and how pull requests still open at collection time are handled. We re-estimate the three most-repeated claims over 42 specifications spanning four public AIDev releases (456,973 to 7,685,281 pull requests), both pull-request tables and six estimators, including Aalen–Johansen competing-risks incidence, with repository-cluster bootstrap uncertainty throughout; we add a 61-paper screened reporting census, repository-stratified re-estimation and a single-coder audit of AIDev’s own human baseline. Reproduction is graded: the five per-agent rates, their denominators and their merge counts recompute to 0.00 percentage points, the task-type ordering to within 1.0 point, seven of eight further statistics inside a 15% tolerance, while two comparator samples cannot be rebuilt from any public release. We then separate four estimands the literature reports interchangeably. The 90-day merge probability tracks the whole-population naive rate—median 0.34 pp apart, at most 4.78 pp over 36 cells—and sits 0.73 to 26.12 points below the closed-only rate, which on two releases exceeds the largest value the realised population could produce: it does not estimate eventual whole-population acceptance, though it is well defined among closed pull requests. Ten months of follow-up resolve 14.1% of the open pool and those resolutions merge below the snapshot rate, so an open pull request is not a rejection but is not missing at random either. Repository stratification moves Claude Code’s odds of merge against Codex from 0.643 to 1.671 on 0.70% of the pair’s pull requests, and the agent–human odds ratio from 0.758 to 0.330. Only five of 61 screened papers name the release they used. We release the panel, the labels, a per-claim manifest and the code."
+  bibtex: |
+    @inproceedings{trantruong2027openpullrequests,
+      author = {Tran Truong, Phat T. and Le, Thi-Hong-Cuc and Nguyen, Duy and Le, Xuan-Bach},
+      title = {Open Pull Requests Are Not Missing at Random: Re-Estimating Agentic Pull-Request Findings Across Four {AIDev} Releases},
+      booktitle = {Proceedings of the 34th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)},
+      year = {2027},
+      note = {To appear}
+    }
 - id: '53'
   year: 2026
   pillar: agents
