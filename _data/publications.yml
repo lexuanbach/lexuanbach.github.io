@@ -5,6 +5,38 @@
 # Unclassified entries, artifacts and thesis remain available in All.
 # ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
 # https://formal-analysis.com/iceccs/2026/
+- id: '56'
+  year: 2027
+  selection_rank: "A"
+  pillar: applied
+  status: To appear
+  number: '[56]'
+  authors: "With Thang Ho Gia, Phat T. Tran-Truong, Dang-Khoa Nguyen & Thai-Minh Truong"
+  title: "Executable Architecture Rules in Open Source: CI Invocation, Exemptions, and Evolution"
+  venue:
+    name: ICSA 2027 (Research Track, CORE Rank A)
+    url: https://conf.researchr.org/home/icsa-2027
+    location: ""
+    date: ""
+  tags:
+  - text: Software Architecture
+    class: verification
+  - text: Conformance Checking
+    class: theory
+  - text: Continuous Integration
+    class: ai
+  - text: Mining Software Repositories
+    class: rag
+  links: []
+  abstract: "Executable architecture rules are intended to support conformance checking, but repository artifacts alone do not show whether checks execute or block violations. We study ArchUnit, import-linter, and dependency-cruiser across 4,300 GitHub repositories, comprising 4,321 repository–tool observations and 11,098 reconstructed rule-file histories, using GitHub Actions command matching, rule parsing, history mining, and source-level replay. Tool-specific workflow evidence appears in 42.5% of import-linter and 11.6% of dependency-cruiser observations; among the 3,994 observations re-collected at the crawl-time commit, resolving package scripts and task runners raises these shares to 54.7% and 36.8%. For ArchUnit, 35.9% contain a Maven or Gradle build/test command, which does not confirm rule execution. Dependency and layering account for 98.1% of import-linter contracts and 58.5% of ArchUnit constructs, whereas 41.6% of the re-extracted dependency-cruiser rules are package-hygiene rules from its initialization template. Initially, 59.2% of dependency-cruiser files contain a non-failing rule, mostly a template default, and 16.2% of import-linter files with contracts ignore some imports. Among files that start without an exemption or non-failing rule, the estimated 12-month incidence of a later revision that adds an exemption or disables a rule is 7.1% for ArchUnit (file-wide detector, 8,132 files), 33.1% for import-linter (contract-level, 624 files), and 14.9% for dependency-cruiser (rule-level, 582 files); these tool-specific estimates concentrate in files adopted in 2025–2026. In 141 ArchUnit repositories with evaluable replayed constraints (120 for violation density), a paired comparison detects no shift in the trend of violation counts or density after rule introduction, but its intervals allow changes in either direction. Workflow evidence and file activity depend on project maturity."
+  bibtex: |
+    @inproceedings{hogia2027executable,
+      author = {Ho Gia, Thang and Tran-Truong, Phat T. and Nguyen, Dang-Khoa and Le, Xuan-Bach and Truong, Thai-Minh},
+      title = {Executable Architecture Rules in Open Source: {CI} Invocation, Exemptions, and Evolution},
+      booktitle = {Proceedings of the 24th IEEE International Conference on Software Architecture (ICSA)},
+      year = {2027},
+      note = {To appear}
+    }
 - id: '55'
   year: 2027
   selection_rank: "A"
