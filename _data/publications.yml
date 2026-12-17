@@ -417,17 +417,29 @@
       class: "theory"
     - text: "Evaluation Validity"
       class: "theory"
-  links: []
+  links:
+    - type: "pdf"
+      url: "/publication/KDD2027.pdf"
+    - type: "doi"
+      url: "https://doi.org/10.1145/3862868.3871291"
+    - type: "code"
+      url: "https://github.com/lxbachcs/InjectedGold-Artifact/tree/v1.0.1"
+  publication_details: "Xuan-Bach Le and Phat T. Tran-Truong contributed equally. Corresponding author: Xuan-Bach Le."
   abstract: >-
-    Citation rerankers are routinely evaluated on small candidate pools built by retrieving each query's nearest neighbours and then <em>inserting</em> the papers it cites, so that first-stage recall is one and the score measures reranking alone. We show that this construction leaves the inserted items identifiable. A cited paper is usually not among a query's nearest neighbours, so once it is spliced into that neighbourhood it sits <em>further</em> from the query than the distractors around it. Ranking each pool by <em>ascending</em> similarity in the space that built it, a rule with no parameters and no training data, reaches 0.842 MAP against 0.713 for the trained ranker we evaluate, while <em>descending</em> similarity reaches 0.063 against a measured chance line of 0.089. The rule wins on all 9 pool populations we measure (+0.129 to +0.194 MAP), in 6 candidate geometries and on two citation corpora, and its size obeys a closed form we test: the share of queries it solves exactly equals the share whose first stage retrieved no cited paper at all, to within 0.005. A decoy control settles the cause with no model involved, because a random admissible paper spliced through the identical code path is recovered at rank 1 in every one of 5705 trials. We release a standalone diagnostic that returns this verdict from a pool file, and a rank-calibrated construction on which no parameter-free rule exceeds 0.191. Re-running the study there changes what the benchmark reports. Effect sizes shrink by factors of 3.1 to 10.3 across the 3 quantities we track, and the trained ranker's lead over an off-the-shelf frozen encoder reverses, from +0.297 in its favour to +0.162 against it.
+    Citation reranking orders candidate papers so that the sources cited by a query paper appear first. Some evaluations guarantee that these citations are present by inserting those the retriever missed. We show how this step exposes the answers when missed citations score below the retrieved distractors: reversing the retrieval order places the citations first. On 1,141 test queries from a 25,000-paper ogbn-arxiv subset, ascending feature cosine achieves 0.842 mean average precision (MAP), compared with 0.713 for our trained two-tower reference ranker. The rule also ranks randomly inserted, unretrieved non-cited papers first in all 5,705 trials. To test how this shortcut shapes model comparisons, we study rank calibration, which redraws distractors while retaining the citations. We retrain the reference ranker for each of ten alternative constructions and compare it with the frozen scientific text encoder SciNCL. Its MAP margin ranges from -0.178 to +0.122, compared with +0.297 on the original pools. Construction therefore changes both the size and, in some cases, the direction of the comparison. A released local-citation reranker improves after calibration on reconstructed pools, while externally released HeaRT pools show no strict separation under the two tested scores. Together, these controls delimit the insertion mechanism. Calibration tests offline sensitivity using known labels, but does not establish neutrality across models. We recommend reporting inverse-score baselines, construction sensitivity, and end-to-end results that retain retrieval failures.
   bibtex: |
     @inproceedings{le2027injectedgold,
       author    = {Le, Xuan-Bach and Tran-Truong, Phat T. and Ha Xuan, Son and Nguyen, Le Anh Duy},
       title     = {Injected Gold: How Oracle Pool Construction Inflates Citation Reranking Results},
-      booktitle = {Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)},
+      booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1},
       year      = {2027},
-      volume    = {1},
-      address   = {San Jose, CA, USA},
+      series    = {KDD '27},
+      publisher = {Association for Computing Machinery},
+      address   = {New York, NY, USA},
+      isbn      = {979-8-4007-3134-1/2027/08},
+      doi       = {10.1145/3862868.3871291},
+      url       = {https://lexuanbach.github.io/publication/KDD2027.pdf},
+      numpages  = {12},
       note      = {To appear}
     }
 
