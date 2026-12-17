@@ -5,6 +5,68 @@
 # Unclassified entries, artifacts and thesis remain available in All.
 # ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
 # https://formal-analysis.com/iceccs/2026/
+- id: '58'
+  year: 2027
+  selection_rank: "A*"
+  pillar: verified
+  status: To appear
+  number: '[58]'
+  authors: "With Phat T. Tran-Truong, Son Ha Xuan, Tung Kieu & Xianzhi Wang"
+  title: "Read Less, Recall More in Document VLMs"
+  venue:
+    name: "ICLR 2027 (CORE Rank A*, acceptance rate: ≈24% of nearly 45,000 submissions)"
+    url: https://iclr.cc/Conferences/2027
+    location: ""
+    date: ""
+  tags:
+  - text: Vision-Language Models
+    class: ai
+  - text: Memorisation
+    class: nlp
+  - text: Privacy Auditing
+    class: verification
+  links: []
+  abstract: >-
+    Document vision-language models (VLMs) fine-tuned on forms see sensitive fields both as pixels and as supervised text. The link between field legibility and detectable memorisation remains unclear because resolution studies change the whole page and its visual-token budget. We introduce Visual Canaries, synthetic identifier–secret documents with matched no-canary controls, and run two interventions on 3 released VLMs: a rendering ladder that changes only the secret’s glyphs at a fixed target, exposure and token count, and a fixed-weight test that changes only the inference context. On Qwen2-VL-2B-Instruct, lowering the control’s transcription accuracy from 1.00 to 0.11 raises the paired memorisation gap from +0.24 to +3.63 [+3.00, +4.26] bits on a 96-distractor rank scale (+13.25 bits on a fitted tail). Corruption and backbone checks preserve the ordering, and duplication amplifies it by +3.69 bits per doubling. Supplying the correct answer in the training prompt lowers the gap at fixed pixels. In the deliberate donor pairing, restoring the paired page under fixed weights recovers +3.18 [+1.90, +4.46] bits although that page holds none of the secret’s pixels; a caller with the identifier, the paired page, the caption format and assistant-prefill capability then samples the secret for 96.0% of Qwen and 90.0% of SmolVLM canaries at one query, and for none without the page. These results motivate comparing text-only and page-conditioned audits and redacting both pixels and training targets.
+  bibtex: |
+    @inproceedings{trantruong2027readless,
+      author = {Tran-Truong, Phat T. and Le, Xuan-Bach and Ha Xuan, Son and Kieu, Tung and Wang, Xianzhi},
+      title = {Read Less, Recall More in Document {VLMs}},
+      booktitle = {Proceedings of the 15th International Conference on Learning Representations (ICLR)},
+      year = {2027},
+      note = {To appear}
+    }
+- id: '57'
+  year: 2027
+  selection_rank: "A*"
+  pillar: verified
+  status: To appear
+  number: '[57]'
+  authors: "With Phuong Huu Vu Tran, Thuan Mai Duc, Phat T. Tran-Truong, Nguyen Le Anh Duy & Son Ha Xuan"
+  title: "SCORE: Smoothed Certified Release and the Center-to-Neighborhood Gap in Prompt Repair"
+  venue:
+    name: "ICLR 2027 (CORE Rank A*, acceptance rate: ≈24% of nearly 45,000 submissions)"
+    url: https://iclr.cc/Conferences/2027
+    location: ""
+    date: ""
+  tags:
+  - text: Prompt Repair
+    class: ai
+  - text: Certified Robustness
+    class: verification
+  - text: Randomized Smoothing
+    class: theory
+  links: []
+  abstract: >-
+    Prompt repair can recover benign requests rejected by an input safety gate, but accepting a repaired prompt does not establish robustness to nearby edits or safety of the generated response. We introduce SCORE (Smoothed Certified Release for Prompt Repair), a selective framework that repairs, certifies, or abstains while explicitly separating center certification, Hamming-neighborhood robustness, and downstream response safety. For fixed, positive categorical smoothing supports, we specialize a likelihood-ratio transfer envelope and maximize it exactly over small candidate-set Hamming balls. We also identify when exact transfer improves a product bound and when finite sampling prevents certification at a given budget. Among 606 held-out unsafe prompts routed to repair, branch-and-bound and beam proposal policies certify 215 and 66 centers, respectively, but neither certifies a repaired prompt at Hamming radius one. A separate frozen dual-gate policy releases 34 of 313 rejected benign prompts after automated fidelity filtering, yet certifies none of these routed prompts at radius one and misses its predeclared joint recovery, risk, and fidelity targets. Development kernel and semantic-support analyses find sparse nonzero neighborhood coverage, so the observed collapse is not a universal claim about smoothing. Finally, two direct Gemma 3 adaptive runs yield 13/224 and 9/224 fresh input-certified prompts with outputs judged harmful by both automated judge families. SCORE is therefore a route-aware audit of what input-side certification does and does not guarantee, not an end-to-end safety certificate.
+  bibtex: |
+    @inproceedings{tran2027score,
+      author = {Tran, Phuong Huu Vu and Mai Duc, Thuan and Tran-Truong, Phat T. and Nguyen, Le Anh Duy and Ha Xuan, Son and Le, Xuan-Bach},
+      title = {{SCORE}: Smoothed Certified Release and the Center-to-Neighborhood Gap in Prompt Repair},
+      booktitle = {Proceedings of the 15th International Conference on Learning Representations (ICLR)},
+      year = {2027},
+      note = {To appear}
+    }
 - id: '56'
   year: 2027
   selection_rank: "A"
