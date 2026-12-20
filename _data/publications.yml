@@ -5,6 +5,161 @@
 # Unclassified entries, artifacts and thesis remain available in All.
 # ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
 # https://formal-analysis.com/iceccs/2026/
+- id: '66'
+  year: 2027
+  selection_rank: "A"
+  pillar: applied
+  status: To appear
+  number: '[66]'
+  authors: "With Huynh-Gia-Huy Pham, Minh Hieu Le, Hoang Nhat Khang Nguyen & Phung Trung Nguyen"
+  title: "When Do Popularity Forecasts Misrank Fact-Checking Priorities? Evidence from Community Notes"
+  venue:
+    name: "WSDM 2027 – Short Paper Track (ICORE Rank A, acceptance rate: 24.8%, 160 of 645 reviewed)"
+    url: "https://wsdm-conference.org/2027/"
+    location: "Hong Kong"
+    date: "February 2027"
+  tags:
+    - text: "Fact-Checking"
+      class: "verification"
+    - text: "Popularity Forecasting"
+      class: "ai"
+    - text: "Community Notes"
+      class: "nlp"
+  links: []
+  abstract: >-
+    Fact-checking priorities should reflect the spread an intervention can still affect. Total-popularity forecasts also include reposts that have already occurred, which can distort priorities when posts are reviewed at different stages of diffusion. We examine this mismatch retrospectively on 27,307 X posts with displayed Community Notes. Holding display times fixed, we score budgeted selections using matched-counterfactual estimates of averted reposts. At a 10% budget, predicting remaining spread yields 13–15% more estimated averted reposts than predicting total reposts by the 36-hour horizon, across three counterfactual constructions. Under the main construction, subtracting observed reposts from the same forecast recovers 96% of the gap without retraining. At this budget, a remaining-spread model using only post age and last-hour reposts performs 0.4 percentage points below the full model. Late reviews limit subtraction, while tight queue capacity exposes weaknesses in the learned two-input rule despite strong performance from raw recent activity. Checks on never-displayed X posts and two rumour corpora support the target comparison. Our findings show how to reuse popularity forecasts and when review timing or capacity calls for a different score.
+  bibtex: |
+    @inproceedings{pham2027popularity,
+      author = {Pham, Huynh-Gia-Huy and Le, Minh Hieu and Nguyen, Hoang Nhat Khang and Nguyen, Phung Trung and Le, Xuan-Bach},
+      title = {When Do Popularity Forecasts Misrank Fact-Checking Priorities? Evidence from {Community Notes}},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper Track},
+      year = {2027},
+      note = {To appear}
+    }
+- id: '65'
+  year: 2027
+  selection_rank: "A"
+  pillar: applied
+  status: To appear
+  number: '[65]'
+  authors: "With Phat T. Tran-Truong, Xuan Ha Vo, Nghia Duong-Trung & Xuan Son Ha"
+  title: "Last but Not Latest: How ASIN Order Breaks Timestamp Ties in Amazon Sequential-Recommendation Benchmarks"
+  venue:
+    name: "WSDM 2027 – Short Paper Track (ICORE Rank A, acceptance rate: 24.8%, 160 of 645 reviewed)"
+    url: "https://wsdm-conference.org/2027/"
+    location: "Hong Kong"
+    date: "February 2027"
+  tags:
+    - text: "Sequential Recommendation"
+      class: "ai"
+    - text: "Timestamp Ties"
+      class: "theory"
+    - text: "Benchmark Evaluation"
+      class: "verification"
+  links: []
+  abstract: >-
+    Leave-one-out evaluation on the Amazon 2014 Beauty, Toys and Sports benchmarks holds out each user's last item, but the timestamps are days, and 43.5% to 49.0% of users have several reviews on their last day. The raw files are sorted by product ID (ASIN), so a stable sort by time makes the held-out item the largest ASIN of the last day for every tied user in all three files; we regenerate the public S3-Rec files and SASRec's Beauty file line for line from this rule. Joining the 2014 files with Amazon Reviews 2023 (timestamps to the second) matches 31.6% to 49.5% of the 2014 reviews and fully recovers the last day of 8.7% to 23.5% of tied users; on this matched subset, the held-out item is the truly last review at or below the chance rate. The tie rule changes model comparisons: EASE and a pairwise transition probe swap places on every dataset and in every random tie draw. On two separate benchmarks rebuilt from the 2023 release, none of five tested day-level protocols reproduces true-order evaluation; the file order distorts the model ranking most (Kendall τ with the true-order ranking 0.67 and 0.50), and random tie-breaking understates every evaluated order-aware model. Papers should state their tie rule and report tied and untied users separately.
+  bibtex: |
+    @inproceedings{trantruong2027last,
+      author = {Tran-Truong, Phat T. and Vo, Xuan Ha and Le, Xuan-Bach and Duong-Trung, Nghia and Ha, Xuan Son},
+      title = {Last but Not Latest: How {ASIN} Order Breaks Timestamp Ties in {Amazon} Sequential-Recommendation Benchmarks},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper Track},
+      year = {2027},
+      note = {To appear}
+    }
+- id: '64'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[64]'
+  authors: "With Phat T. Tran-Truong, Xuan Ha Vo, Nghia Duong-Trung & Xuan Son Ha"
+  title: "Knock, Knock, No Answer: What \"Respecting robots.txt\" Means on Live-Web Agent Benchmarks"
+  venue:
+    name: "WSDM 2027 – Short Paper Track (ICORE Rank A, acceptance rate: 24.8%, 160 of 645 reviewed)"
+    url: "https://wsdm-conference.org/2027/"
+    location: "Hong Kong"
+    date: "February 2027"
+  tags:
+    - text: "Web Agents"
+      class: "ai"
+    - text: "robots.txt"
+      class: "verification"
+    - text: "Benchmark Auditing"
+      class: "verification"
+  links: []
+  abstract: >-
+    What would respecting robots.txt mean on live-web agent benchmarks? For each task of Mind2Web-Live, WebBench and WebVoyager we ask whether its annotated reference path passes through a URL that robots.txt disallows, using robots.txt files fetched from hosts with six honest client identities. For an agent that no site names, this conflict rate on Mind2Web-Live is 15.1%, 22.7% or 47.4%, depending only on what the client does when robots.txt cannot be read (no response, a 5xx, or a 401/403). That clients differ here is known; we show that this status rule moves the rate by 32.3 points on Mind2Web-Live and 17.4 on WebBench, more than the parser, interpreter version, client identity or fetch wave (3 waves started within 6.0 hours), also with exceptional fetch states excluded or at either bound. Whether robots.txt is refused depends on who asks: Python's default client is refused at 128 of 449 WebBench hosts, our research client at 56. Four shipped tools implement the two ends of this band. No agent is run: a conflict means that the recorded path fails the check, not that the task is impossible.
+  bibtex: |
+    @inproceedings{trantruong2027knock,
+      author = {Tran-Truong, Phat T. and Vo, Xuan Ha and Le, Xuan-Bach and Duong-Trung, Nghia and Ha, Xuan Son},
+      title = {Knock, Knock, No Answer: What "Respecting {robots.txt}" Means on Live-Web Agent Benchmarks},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper Track},
+      year = {2027},
+      note = {To appear}
+    }
+- id: '63'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[63]'
+  authors: "With Phung Trung Nguyen, Dang Nghia Nguyen, Minh Hieu Le, Hoang Nhat Khang Nguyen & Huynh-Gia-Huy Pham"
+  title: "What Do UI-Drift Tests Measure? An Accessibility-Tree Audit of Web Grounding"
+  venue:
+    name: "WSDM 2027 – Short Paper Track (ICORE Rank A, acceptance rate: 24.8%, 160 of 645 reviewed)"
+    url: "https://wsdm-conference.org/2027/"
+    location: "Hong Kong"
+    date: "February 2027"
+  tags:
+    - text: "Web Grounding"
+      class: "ai"
+    - text: "UI Drift"
+      class: "verification"
+    - text: "Accessibility Trees"
+      class: "verification"
+  links: []
+  abstract: >-
+    UI-drift tests can change a web page without changing the observation used by a grounder. We study this distinction in offline web-element grounding on restored, unstyled snapshots. A browser based accessibility-tree (AX) audit checks whether an edit preserves the defined AX observation and tracked element correspondence. For a deterministic grounder using only this observation, preservation guarantees the same selection, including an incorrect one. On 1100 AX-preserving step/edit pairs from 546 Mind2Web steps, a Qwen2.5-7B grounder using a MindAct-style document object model (DOM) view or retrieved raw-DOM snippets breaks 14% and 24% of initially correct selections, respectively. Net accuracy changes are only -3.9 and -1.3 percentage points, with only the MindAct interval excluding zero. A shared-candidate analysis finds lower break rates on pairs initially correct under both configurations, while a matched retriever comparison further demonstrates the importance of candidate retrieval. Audits of released examples illustrate how observation-specific results depend on each policy’s actual inputs. We recommend reporting full-set accuracy, conditional break rates and observation-specific strata. The audit applies to matched grounding states. Action outcomes and rollout success require separate evaluation.
+  bibtex: |
+    @inproceedings{nguyen2027uidrift,
+      author = {Nguyen, Phung Trung and Nguyen, Dang Nghia and Le, Minh Hieu and Nguyen, Hoang Nhat Khang and Pham, Huynh-Gia-Huy and Le, Xuan-Bach},
+      title = {What Do {UI-Drift} Tests Measure? An Accessibility-Tree Audit of Web Grounding},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper Track},
+      year = {2027},
+      note = {To appear}
+    }
+- id: '62'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[62]'
+  authors: "With Chi Nhan Tran & Tran Quang Nguyen"
+  title: "Better Compliance, Unreliable Reports: Auditing Exposure Constraints in LLM Rerankers"
+  venue:
+    name: "WSDM 2027 – Short Paper Track (ICORE Rank A, acceptance rate: 24.8%, 160 of 645 reviewed)"
+    url: "https://wsdm-conference.org/2027/"
+    location: "Hong Kong"
+    date: "February 2027"
+  tags:
+    - text: "LLM Reranking"
+      class: "ai"
+    - text: "Exposure Constraints"
+      class: "theory"
+    - text: "Compliance Auditing"
+      class: "verification"
+  links: []
+  abstract: >-
+    A large language model (LLM) reranker can return both a recommendation list and a claim that it meets an exposure requirement. We audit whether these reports identify violations of a position-weighted exposure floor, using MovieLens-1M and MIND with metadata-defined groups. We evaluate three 7B–9B models across prompt and constraint variants, plus four additional configurations on MovieLens. Under the standard prompt, the core models claim compliance for all 10,038 valid outputs on feasible slates, including 6,552 violations under unrounded weights (6,544 under the displayed weights). Higher compliance can still leave failures unreported. Qwen3-8B in thinking mode identifies only 2 of 14 violations among 98 valid outputs under unrounded weights. With displayed weights, 5 violations remain and only 2 are detected. Single-pass compliance-token probabilities show weak or inverse discrimination for the core models. Separate audits can increase detection while also rejecting compliant rankings. Exact feedback improves reporting in some settings. Our audit distinguishes failure detection from ranking compliance and supports independent exposure checks before rankings are served.
+  bibtex: |
+    @inproceedings{tran2027compliance,
+      author = {Tran, Chi Nhan and Nguyen, Tran Quang and Le, Xuan-Bach},
+      title = {Better Compliance, Unreliable Reports: Auditing Exposure Constraints in {LLM} Rerankers},
+      booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper Track},
+      year = {2027},
+      note = {To appear}
+    }
 - id: '61'
   year: 2027
   selection_rank: "A*"
