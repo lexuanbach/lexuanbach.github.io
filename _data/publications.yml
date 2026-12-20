@@ -18,7 +18,13 @@
     url: ""
     location: ""
     date: ""
-  tags: []
+  tags:
+    - text: "Software Testing"
+      class: "verification"
+    - text: "Requirements Coverage"
+      class: "verification"
+    - text: "PAC Guarantees"
+      class: "theory"
   links: []
   abstract: >-
     Coverage percentages count exercised behaviours but leave their workload frequency unresolved. ReqPAC bounds the probability that a fresh execution reaches a required behaviour without a passing checked test. We freeze the suite, interpretations, checks and workload before collecting fresh, independent audit executions. Under explicit modelling and independence assumptions, the probability of accepting a suite whose residual risk exceeds the specified tolerance is at most the allocated error budget. Full checked coverage permits structural acceptance after prerequisite checks. For remaining gaps, an exact binomial upper bound determines acceptance. The guarantee supports alternative interpretations, repeated repairs and workload changes covered by a valid shift bound. Our evaluation separates coverage, acceptance power and the cost of a stopping decision. Eight of 164 error-consistency suites reaching 90% coverage exceed a 5% residual-risk tolerance. Partial acceptance is interpretation-specific, with family certification requiring all retained interpretations. Two matched continuation studies find that completing coverage costs fewer operations on average in our small models. Bypassing audits at full coverage reduces overhead. On identical fixed-suite streams, exact-binomial auditing accepts more often than the zero-hit rule. Its continuation strategy accepts more campaigns at higher cost. The choice depends jointly on acceptance power and execution cost.
@@ -43,7 +49,13 @@
     url: ""
     location: ""
     date: ""
-  tags: []
+  tags:
+    - text: "LLM Test Generation"
+      class: "ai"
+    - text: "Test Assertions"
+      class: "verification"
+    - text: "Reference-Free Evaluation"
+      class: "theory"
   links: []
   abstract: >-
     A generated test can reinforce a bug when its expected answer comes from faulty code. We measure this dependence with ∆log-prob: the increase in an expected value’s log-probability when code accompanies the specification. Scoring needs neither execution nor a correct reference. On 2499 execution-labelled Qwen2.5-Coder-7B assertions from synthetic HumanEval+ and MBPP+ faults, confidence fails within prompts to separate misguided assertions, which pass only on buggy code, from bug-revealing assertions, which pass only on correct code. ∆log-prob achieves an area under the receiver operating characteristic curve (AUROC) of 0.90 [0.85, 0.94] (95% confidence interval). This comparison favours code-agreement signals, so we also compare with all other retained assertions (exploratory AUROC 0.80 [0.75, 0.84]). A development-calibrated threshold flags 62% of held-out misguided assertions and 1.9% [1.2, 2.8] of 2560 sound assertions (passing correct code). Yet selecting a fixed number of low-score assertions harms test quality on correct code. Code dependence warrants study as a warning signal, but low scores do not ensure useful tests.
@@ -68,7 +80,13 @@
     url: ""
     location: ""
     date: ""
-  tags: []
+  tags:
+    - text: "WiFi Sensing"
+      class: "ai"
+    - text: "Identity Leakage"
+      class: "ai"
+    - text: "Privacy Auditing"
+      class: "verification"
   links: []
   abstract: >-
     WiFi channel-state-information (CSI) sensing is promoted as the privacy-friendly alternative to cameras, yet no study has measured how much identity a deployed activity-recognition artifact exposes, or what is responsible for it. We audit 219 trained or audited models—four architectures, two public multi-user datasets, three seeds—with layer-wise identity probes, cross-appearance re-identification and shadow-calibrated user-level membership inference, bracketing every measurement with three controls: the same attacks on the raw input with no network, on the same architecture untrained, and on a model trained with identity labels. On raw CSI amplitude an activity-only encoder identifies one of 14 walkers at up to 0.815 (chance 0.071) and re-identifies at 0.537 across a change of clothing; an untrained network of the same architecture reaches 0.739 and the raw signal alone reaches 0.754 with re-identification 0.725, so activity training shifts the probe by at most 0.076 and downwards for three of four architectures. Consistent with this, gradient-reversal identity scrubbing and domain-adversarial training leave leakage unchanged, while DP-SGD drives sample-level membership inference from 0.712 to chance, linear concept erasure halves the shipped embedding's probe for a 1–4 point F1 cost, and sensor-side abstraction cuts the model-free probe from 0.754 to 0.415. Shadow-calibrated membership inference is significant (AUC 0.93, exact permutation p=0.002) where the naive audit is not. Here “inherited” means already probe-accessible before activity training under these cohorts and instruments, not an information-theoretic claim.
@@ -493,7 +511,7 @@
     - text: "Evaluation Validity"
       class: "theory"
   links:
-    - type: "pdf"
+    - type: "paper"
       url: "/publication/KDD2027.pdf"
     - type: "doi"
       url: "https://doi.org/10.1145/3862868.3871291"
