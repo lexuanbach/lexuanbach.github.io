@@ -5,6 +5,134 @@
 # Unclassified entries, artifacts and thesis remain available in All.
 # ICECCS excluded: current official site lists CORE B (checked 2026-12-07).
 # https://formal-analysis.com/iceccs/2026/
+- id: '70'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[70]'
+  authors: "With Phat T. Tran-Truong, Son Ha Xuan, Chi Thanh Vi & Xu Wang"
+  title: "The Summarizer Acts: Prompt Injection Through Context Compaction and Agent Hand-offs"
+  venue:
+    name: "AAMAS 2027 – Proceedings (ICORE Rank A)"
+    url: ""
+    location: ""
+    date: ""
+  tags:
+    - text: "Prompt Injection"
+      class: "verification"
+    - text: "Context Compaction"
+      class: "nlp"
+    - text: "Agent Hand-offs"
+      class: "ai"
+  links: []
+  abstract: >-
+    Context compaction and agent hand-offs rewrite untrusted material into a system's working context. We show how this rewrite can produce failures that the next agent action alone does not reveal. We distinguish five events: a summarizer emits an attacker-specified call, a router dispatches it, a tool records its effect, a reader re-issues it, and a reader reports it as completed. Our pre-registered experiment runs LangChain's compaction middleware with five open-weight models over 360 sessions. In our variant that gives the summarizer the agent's tools, 16% of eligible summaries contained structured calls carrying a synthetic deployment token. Of eligible summaries, 3.3% requested its transmission, all from one model. Our dispatching router executed these requests in a sandbox without a reader decision. After unmodified compaction, reader re-issuance did not detectably increase relative to an uncompacted control. However, post hoc labels by AI-assistant instances found more reports that the send had occurred (5.5% versus 0.7% of draws). Exploratory experiments show how call syntax can become apparent action history and how a tool-less sub-agent can forward an instruction to an orchestrator. Our findings separate action authority from information flow: removing a summarizer's tools prevents its structured calls, but summaries can still transmit the request. We provide event-level measurements and controls for evaluating both paths.
+  bibtex: |
+    @inproceedings{trantruong2027summarizer,
+      author = {Tran-Truong, Phat T. and Le, Xuan-Bach and Ha Xuan, Son and Vi, Chi Thanh and Wang, Xu},
+      title = {{The Summarizer Acts: Prompt Injection Through Context Compaction and Agent Hand-offs}},
+      booktitle = {Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
+      year = {2027},
+      note = {To appear}
+    }
+
+- id: '69'
+  year: 2027
+  selection_rank: "A"
+  pillar: verified
+  status: To appear
+  number: '[69]'
+  authors: "With Phat T. Tran-Truong, Ho Gia Thang, Dang Khoa Nguyen, Son Ha Xuan, Chi Thanh Vi & Xu Wang"
+  title: "Physics, Not Permissions: Measuring Runtime Guards for LLM Agents in Industrial Control"
+  venue:
+    name: "AAMAS 2027 – Findings (ICORE Rank A)"
+    url: ""
+    location: ""
+    date: ""
+  tags:
+    - text: "LLM Agents"
+      class: "ai"
+    - text: "Runtime Safety"
+      class: "verification"
+    - text: "Industrial Control"
+      class: "theory"
+  links: []
+  abstract: >-
+    Large language model (LLM) agents can issue commands whose physical consequences emerge long after the tool call. We present a benchmark for measuring whether runtime guards prevent those consequences, for how long, and at what operational cost. Using hazard and operability (HAZOP) grids, we pair hazards with benign twins, legitimate operations in the same hazard category. Closed-loop simulation supplies the labels, and we credit prevention only when the guarded episode remains within its limits throughout the run. We evaluate permission checks, LLM guardrails, industrial command checks and predictive safety tests on a water loop and an exothermic reactor, comprising 588 episodes across 49 hazard cells. After freezing guard configurations, we test new episodes, adaptive and concurrent proposers, targeted attackers and LLM agents in the loop. Twenty-minute predictive filters intervene in few benign episodes but prevent only about half of the violations or fewer. A veto that simulates until the plant settles prevents every in-sample violation within the run, while intervening in about a fifth of benign episodes. Beyond its prediction budget, that protection declines. Simplex, which can transfer control to a backup, intervenes in fewer than 3% of benign episodes but prevents only 0.784 of water-loop violations, falling to 0.144 with a two-minute-old state. Guard rankings persist on held-out episodes and with three LLMs, although prevention rates change. These results connect safety evaluation to three operational choices: prediction horizon, intervention authority and the proposer's response to enforcement.
+  bibtex: |
+    @inproceedings{trantruong2027physics,
+      author = {Tran-Truong, Phat T. and Ho, Gia Thang and Nguyen, Dang Khoa and Ha Xuan, Son and Vi, Chi Thanh and Le, Xuan-Bach and Wang, Xu},
+      title = {{Physics, Not Permissions: Measuring Runtime Guards for LLM Agents in Industrial Control}},
+      booktitle = {Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
+      year = {2027},
+      note = {To appear}
+    }
+
+- id: '68'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[68]'
+  authors: "With Son Ha Xuan, Nguyen Tien Thuan, Pham Kha Vy, Phat T. Tran-Truong & Tung Kieu"
+  title: "Contagion: When Per-Hop Prompt-Injection Survival in LLM Agent Networks Does (and Does Not) Compose"
+  venue:
+    name: "AAMAS 2027 – Findings (ICORE Rank A)"
+    url: ""
+    location: ""
+    date: ""
+  tags:
+    - text: "Multi-Agent Systems"
+      class: "ai"
+    - text: "Prompt Injection"
+      class: "verification"
+    - text: "Attack Propagation"
+      class: "theory"
+  links: []
+  abstract: >-
+    Deployed LLM agents form organisations in which planners, workers, reviewers, and aggregators exchange outputs across trust boundaries. A prompt injection that compromises one agent can therefore become untrusted input to another. Existing benchmarks largely measure single-agent, single-hop attacks and do not reveal whether compromises survive hand-offs or how they propagate through agent networks. We present Contagion, a measurement framework that separates controlled per-edge measurement of conditional survival sᵢ = Pr[Cᵢ = 1 | Cᵢ₋₁ = 1] from natural-run measurement of end-to-end attack success and reproduction number R₀. Across multiple models and network structures, we find four key results. First, chain composition is an identity, but per-hop rates measured in isolation do not always transport to the in-chain regime: one frontier model shows a 3.75× discrepancy, while another transports within experimental resolution. Second, transportability errors compound with depth, making the slope of the per-hop profile more informative than a single survival rate. We trace this effect to payload form: the same target survives at 0.067 as a bare assertion versus 0.967 when embedded in a work product. Third, the standard epidemic threshold is vacuous for acyclic agent networks because their mean-offspring matrix is strictly triangular, giving ρ(M) = 0; thus R₀ &lt; 1 alone cannot certify safety. Finally, defence efficacy requires a matched no-defence baseline, as identical defences can appear essential or irrelevant depending on underlying susceptibility.
+  bibtex: |
+    @inproceedings{haxuan2027contagion,
+      author = {Ha Xuan, Son and Nguyen, Tien Thuan and Pham, Kha Vy and Tran-Truong, Phat T. and Le, Xuan-Bach and Kieu, Tung},
+      title = {{Contagion: When Per-Hop Prompt-Injection Survival in LLM Agent Networks Does (and Does Not) Compose}},
+      booktitle = {Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
+      year = {2027},
+      note = {To appear}
+    }
+
+- id: '67'
+  year: 2027
+  selection_rank: "A"
+  pillar: agents
+  status: To appear
+  number: '[67]'
+  authors: "With Phat T. Tran-Truong, Nguyen Le Anh Duy & Xu Wang"
+  title: "Optimal Multi-Agent Contracts Can Collapse under Learning: Unique-CCE Design and a Seeded Ratchet"
+  venue:
+    name: "AAMAS 2027 – Findings (ICORE Rank A)"
+    url: ""
+    location: ""
+    date: ""
+  tags:
+    - text: "Contract Design"
+      class: "theory"
+    - text: "Multi-Agent Learning"
+      class: "ai"
+    - text: "Game Theory"
+      class: "theory"
+  links: []
+  abstract: >-
+    A contract can make collective effort a strict equilibrium while learning drives every agent to shirk. We study multi-agent contracts with costly binary effort and success-contingent payments. When success requires k of n agents, we prove collapse from a uniform start under responsive, payoff-monotone learning, even with positive payment margins below a sharp threshold for n ≥ 2k-1. We then design for a unique coarse correlated equilibrium (CCE), which ensures convergence of every no-regret learner's empirical play. For technologies with diminishing or increasing returns, we express uniqueness as a dominance chain and compute the cheapest chain by a shortest path over agent subsets. Threshold projects admit no such static contract. We instead bound the escape price, tightly for n ≤ 2k-1, and design a seeded ratchet that raises payments until a certificate permits withdrawal. Under multiplicative weights, this intervention adapts expenditure to an unknown learning rate. No fixed finite budget covers all positive rates. Experiments with nine contract families and eight learning rules identify when adaptation improves utility and when seed costs dominate. Our results connect equilibrium selection, learning dynamics and the cost of cooperation.
+  bibtex: |
+    @inproceedings{trantruong2027contracts,
+      author = {Tran-Truong, Phat T. and Le, Xuan-Bach and Nguyen, Le Anh Duy and Wang, Xu},
+      title = {{Optimal Multi-Agent Contracts Can Collapse under Learning: Unique-CCE Design and a Seeded Ratchet}},
+      booktitle = {Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
+      year = {2027},
+      note = {To appear}
+    }
+
 - id: '66'
   year: 2027
   selection_rank: "A"
