@@ -2,7 +2,7 @@
 #
 # Fields:
 #   name          Full name (required)
-#   level         "master" | "undergraduate"   -> which section the entry appears in
+#   level         "master" | "undergraduate" | "collaborator"   -> which section the entry appears in
 #   status        "current" | "former"         -> Current vs Former subsection
 #   affiliation   Institution / faculty
 #   period        e.g. "2024 – present", "2022 – 2024" (omit or leave "" to hide)
@@ -20,7 +20,7 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Visual anomaly detection and risk-aware recovery for robotic manipulation"
-  publications: ["23", "24", "22", "12"]
+  publications: ["24", "23", "22", "12"]
   links: []
 
 - name: "Thi-Hong-Cuc Le"
@@ -29,7 +29,7 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Repository-level vulnerability detection and explainable AI for software engineering"
-  publications: ["27", "20", "13"]
+  publications: ["55", "54", "27", "20", "13"]
   links: []
 
 - name: "Hoang-Quoc-Bao Hua"
@@ -47,7 +47,7 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Poison-resilient retrieval-augmented generation and longitudinal trust mining"
-  publications: ["27"]
+  publications: ["61", "57", "27"]
   links: []
 
 - name: "Duc-Thuan Mai"
@@ -56,7 +56,7 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Poison-resilient retrieval-augmented generation and longitudinal trust mining"
-  publications: ["37", "36", "35", "27"]
+  publications: ["61", "57", "37", "36", "35", "27"]
   links: []
 
 - name: "Khoa Phan"
@@ -125,7 +125,7 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Examination room usage optimization via greedy and exact methods"
-  publications: ["37", "36", "35", "18"]
+  publications: ["66", "63", "50", "49", "45", "37", "36", "35", "18"]
   links: []
 
 - name: "Phung-Trung-Nguyen Nguyen"
@@ -134,11 +134,11 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Cost-aware LLM test generation with reinforcement learning"
-  publications: ["37", "36", "35"]
+  publications: ["66", "63", "37", "36", "35"]
   links: []
 
 # ----------------------------------------------------------- Collaborators ---
-# Research collaborators (not supervised students).
+# Former students may also have a current collaboration.
 
 - name: "Phat T. Tran-Truong"
   level: "collaborator"
@@ -146,7 +146,7 @@
   affiliation: "HCMUT, Faculty of Computer Science and Engineering"
   period: ""
   topic: "Agent reliability, verified data-mining discovery, and program analysis with LLMs"
-  publications: ["38", "34", "33", "32", "31", "29", "28", "26", "25", "21", "17"]
+  publications: ["70", "69", "68", "67", "65", "64", "60", "59", "58", "57", "56", "55", "54", "53", "52", "51", "50", "49", "48", "47", "46", "45", "44", "43", "42", "41", "39", "38", "34", "33", "32", "31", "30", "29", "28", "26", "25", "21", "17"]
   links: []
 
 - name: "Son Ha Xuan"
@@ -155,8 +155,40 @@
   affiliation: "RMIT University"
   period: ""
   topic: "Synthetic-data auditing, agent memory privacy, and verified discovery"
-  publications: ["38", "34", "31", "30", "28", "26", "25"]
+  publications: ["70", "69", "68", "65", "64", "59", "58", "57", "51", "48", "47", "46", "45", "44", "43", "42", "41", "38", "34", "31", "30", "28", "26", "25"]
   links: []
+
+- name: "Kha Le-Minh"
+  level: "collaborator"
+  status: "current"
+  topic: "Joint multi-intent detection and slot filling for Vietnamese"
+  publications: ["11"]
+
+- name: "Xianzhi Wang"
+  level: "collaborator"
+  status: "current"
+  affiliation: "University of Technology Sydney"
+  topic: "Document understanding with vision-language models"
+  publications: ["58"]
+  links:
+    - text: "UTS"
+      url: "https://profiles.uts.edu.au/XIANZHI.WANG"
+
+- name: "Xu Wang"
+  level: "collaborator"
+  status: "current"
+  affiliation: "University of Technology Sydney"
+  topic: "Prompt injection, runtime safeguards and multi-agent contracts"
+  publications: ["70", "69", "67"]
+  links:
+    - text: "UTS"
+      url: "https://profiles.uts.edu.au/Xu.Wang"
+
+- name: "Phong Chung"
+  level: "collaborator"
+  status: "current"
+  topic: "Joint multi-intent detection and slot filling for Vietnamese"
+  publications: ["11"]
 
 # ------------------------------------------------------------------ To add ---
 # Co-authors whose level / status I could not confirm from the papers.

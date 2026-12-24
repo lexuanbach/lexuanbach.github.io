@@ -8,6 +8,8 @@
 # Publication titles, abstracts, venues and tags are deliberately left in English.
 
 terms:
+  "Document understanding with vision-language models": "Hiểu tài liệu bằng mô hình thị giác–ngôn ngữ"
+  "Prompt injection, runtime safeguards and multi-agent contracts": "Tấn công chèn lệnh, cơ chế bảo vệ khi thực thi và hợp đồng đa tác tử"
   # Publication links
   "Paper": "Bài báo"
   "Code": "Mã nguồn"
